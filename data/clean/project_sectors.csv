@@ -1,0 +1,2183 @@
+project_id,sector,sector_en
+1,سكني,Residential
+2,حكومي,Government
+3,تجاري,Commercial
+4,تجاري,Commercial
+5,سكني,Residential
+6,تجاري,Commercial
+6,سكني,Residential
+7,تجاري,Commercial
+8,سكني,Residential
+9,تجاري,Commercial
+10,تجاري,Commercial
+10,سكني,Residential
+11,تجاري,Commercial
+11,سكني,Residential
+12,تجاري,Commercial
+12,سكني,Residential
+13,سكني,Residential
+14,تجاري,Commercial
+15,سكني,Residential
+16,سكني,Residential
+17,سكني,Residential
+18,تجاري,Commercial
+18,سكني,Residential
+19,سكني,Residential
+20,سكني,Residential
+21,سكني,Residential
+22,سكني,Residential
+23,سكني,Residential
+24,تجاري,Commercial
+25,تجاري,Commercial
+25,رياضي,Sports
+25,سكني,Residential
+26,سكني,Residential
+27,تجاري,Commercial
+28,تجاري,Commercial
+28,سكني,Residential
+29,سكني,Residential
+30,تجاري,Commercial
+30,سكني,Residential
+31,ترفيهي/سياحي,Entertainment & Tourism
+31,حكومي,Government
+32,تجاري,Commercial
+32,سكني,Residential
+33,تجاري,Commercial
+34,ترفيهي/سياحي,Entertainment & Tourism
+35,تجاري,Commercial
+35,ترفيهي/سياحي,Entertainment & Tourism
+35,سكني,Residential
+36,تجاري,Commercial
+37,تجاري,Commercial
+37,سكني,Residential
+38,تجاري,Commercial
+38,ترفيهي/سياحي,Entertainment & Tourism
+39,تجاري,Commercial
+40,ترفيهي/سياحي,Entertainment & Tourism
+40,سكني,Residential
+41,تعليمي,Education
+42,تعليمي,Education
+42,حكومي,Government
+43,تعليمي,Education
+44,تعليمي,Education
+44,ديني/خيري,Religious & Charity
+45,سكني,Residential
+46,صناعي,Industrial
+47,صناعي,Industrial
+48,تجاري,Commercial
+49,ترفيهي/سياحي,Entertainment & Tourism
+49,تعليمي,Education
+49,حكومي,Government
+49,سكني,Residential
+49,صحي,Healthcare
+49,علمي,Scientific
+50,ترفيهي/سياحي,Entertainment & Tourism
+51,حكومي,Government
+52,حكومي,Government
+52,سكني,Residential
+53,سكني,Residential
+54,حكومي,Government
+54,سكني,Residential
+55,حكومي,Government
+55,سكني,Residential
+56,تعليمي,Education
+56,سكني,Residential
+57,تعليمي,Education
+57,سكني,Residential
+58,تجاري,Commercial
+58,سكني,Residential
+59,حكومي,Government
+59,سكني,Residential
+60,سكني,Residential
+61,تعليمي,Education
+61,حكومي,Government
+61,سكني,Residential
+62,سكني,Residential
+63,سكني,Residential
+64,حكومي,Government
+64,سكني,Residential
+65,حكومي,Government
+65,سكني,Residential
+66,حكومي,Government
+66,سكني,Residential
+67,حكومي,Government
+67,سكني,Residential
+68,تعليمي,Education
+68,حكومي,Government
+68,سكني,Residential
+69,حكومي,Government
+70,حكومي,Government
+70,سكني,Residential
+71,حكومي,Government
+71,سكني,Residential
+72,سكني,Residential
+73,حكومي,Government
+74,حكومي,Government
+74,سكني,Residential
+75,حكومي,Government
+75,سكني,Residential
+76,سكني,Residential
+76,صحي,Healthcare
+77,سكني,Residential
+78,حكومي,Government
+78,سكني,Residential
+79,سكني,Residential
+80,حكومي,Government
+80,سكني,Residential
+81,سكني,Residential
+82,حكومي,Government
+83,تجاري,Commercial
+84,صناعي,Industrial
+85,حكومي,Government
+86,تعليمي,Education
+87,تجاري,Commercial
+87,سكني,Residential
+88,حكومي,Government
+88,سكني,Residential
+89,سكني,Residential
+90,تجاري,Commercial
+90,سكني,Residential
+91,سكني,Residential
+92,تجاري,Commercial
+92,ديني/خيري,Religious & Charity
+93,تجاري,Commercial
+93,سكني,Residential
+94,تجاري,Commercial
+95,صناعي,Industrial
+96,صناعي,Industrial
+97,صناعي,Industrial
+98,سكني,Residential
+99,تجاري,Commercial
+100,ترفيهي/سياحي,Entertainment & Tourism
+101,صناعي,Industrial
+102,ترفيهي/سياحي,Entertainment & Tourism
+102,سكني,Residential
+103,حكومي,Government
+103,رياضي,Sports
+104,علمي,Scientific
+105,حكومي,Government
+106,صناعي,Industrial
+107,سكني,Residential
+108,حكومي,Government
+108,سكني,Residential
+109,تعليمي,Education
+109,حكومي,Government
+109,سكني,Residential
+110,سكني,Residential
+111,سكني,Residential
+112,ترفيهي/سياحي,Entertainment & Tourism
+113,سكني,Residential
+114,سكني,Residential
+115,تجاري,Commercial
+115,ترفيهي/سياحي,Entertainment & Tourism
+115,سكني,Residential
+115,صحي,Healthcare
+116,تعليمي,Education
+117,ترفيهي/سياحي,Entertainment & Tourism
+117,تعليمي,Education
+117,رياضي,Sports
+118,ترفيهي/سياحي,Entertainment & Tourism
+118,سكني,Residential
+118,صحي,Healthcare
+119,ديني/خيري,Religious & Charity
+119,سكني,Residential
+120,تجاري,Commercial
+121,ترفيهي/سياحي,Entertainment & Tourism
+121,تعليمي,Education
+122,ترفيهي/سياحي,Entertainment & Tourism
+122,سكني,Residential
+123,حكومي,Government
+123,علمي,Scientific
+124,تجاري,Commercial
+125,ترفيهي/سياحي,Entertainment & Tourism
+126,ترفيهي/سياحي,Entertainment & Tourism
+127,تعليمي,Education
+127,صحي,Healthcare
+128,حكومي,Government
+128,صحي,Healthcare
+129,حكومي,Government
+129,صحي,Healthcare
+130,حكومي,Government
+130,صحي,Healthcare
+131,صحي,Healthcare
+132,تجاري,Commercial
+133,حكومي,Government
+134,حكومي,Government
+135,سكني,Residential
+136,سكني,Residential
+137,تجاري,Commercial
+138,تجاري,Commercial
+139,ديني/خيري,Religious & Charity
+140,تجاري,Commercial
+141,تجاري,Commercial
+142,ترفيهي/سياحي,Entertainment & Tourism
+143,ترفيهي/سياحي,Entertainment & Tourism
+144,حكومي,Government
+144,سكني,Residential
+145,سكني,Residential
+146,ترفيهي/سياحي,Entertainment & Tourism
+147,سكني,Residential
+148,تجاري,Commercial
+148,ترفيهي/سياحي,Entertainment & Tourism
+149,سكني,Residential
+150,تعليمي,Education
+151,تعليمي,Education
+152,تعليمي,Education
+153,تعليمي,Education
+154,تعليمي,Education
+155,تعليمي,Education
+156,تعليمي,Education
+156,حكومي,Government
+157,تعليمي,Education
+158,تعليمي,Education
+159,تعليمي,Education
+160,تجاري,Commercial
+161,تجاري,Commercial
+162,تجاري,Commercial
+162,ترفيهي/سياحي,Entertainment & Tourism
+163,سكني,Residential
+164,ترفيهي/سياحي,Entertainment & Tourism
+165,تجاري,Commercial
+166,تجاري,Commercial
+167,ترفيهي/سياحي,Entertainment & Tourism
+168,ترفيهي/سياحي,Entertainment & Tourism
+169,تجاري,Commercial
+170,ترفيهي/سياحي,Entertainment & Tourism
+171,سكني,Residential
+172,حكومي,Government
+173,حكومي,Government
+174,ترفيهي/سياحي,Entertainment & Tourism
+174,سكني,Residential
+175,تجاري,Commercial
+176,ترفيهي/سياحي,Entertainment & Tourism
+177,ترفيهي/سياحي,Entertainment & Tourism
+177,حكومي,Government
+177,سكني,Residential
+177,علمي,Scientific
+178,سكني,Residential
+179,ترفيهي/سياحي,Entertainment & Tourism
+180,تجاري,Commercial
+181,تجاري,Commercial
+181,ترفيهي/سياحي,Entertainment & Tourism
+182,تجاري,Commercial
+183,تجاري,Commercial
+184,حكومي,Government
+184,صحي,Healthcare
+185,تجاري,Commercial
+185,ترفيهي/سياحي,Entertainment & Tourism
+186,تجاري,Commercial
+186,ترفيهي/سياحي,Entertainment & Tourism
+187,ترفيهي/سياحي,Entertainment & Tourism
+188,تجاري,Commercial
+188,ترفيهي/سياحي,Entertainment & Tourism
+188,سكني,Residential
+189,ترفيهي/سياحي,Entertainment & Tourism
+190,تجاري,Commercial
+191,تجاري,Commercial
+192,تجاري,Commercial
+192,سكني,Residential
+193,تجاري,Commercial
+194,تجاري,Commercial
+195,ترفيهي/سياحي,Entertainment & Tourism
+196,تجاري,Commercial
+196,سكني,Residential
+197,صناعي,Industrial
+198,سكني,Residential
+199,سكني,Residential
+200,سكني,Residential
+201,تجاري,Commercial
+202,حكومي,Government
+203,حكومي,Government
+204,تجاري,Commercial
+205,سكني,Residential
+206,تجاري,Commercial
+206,سكني,Residential
+207,حكومي,Government
+207,سكني,Residential
+208,تجاري,Commercial
+209,سكني,Residential
+210,ترفيهي/سياحي,Entertainment & Tourism
+210,تعليمي,Education
+211,تجاري,Commercial
+212,حكومي,Government
+213,ترفيهي/سياحي,Entertainment & Tourism
+214,ترفيهي/سياحي,Entertainment & Tourism
+215,تجاري,Commercial
+216,تجاري,Commercial
+216,ترفيهي/سياحي,Entertainment & Tourism
+217,تجاري,Commercial
+218,تجاري,Commercial
+218,ترفيهي/سياحي,Entertainment & Tourism
+219,صناعي,Industrial
+220,تجاري,Commercial
+220,سكني,Residential
+221,تجاري,Commercial
+222,سكني,Residential
+223,سكني,Residential
+224,ترفيهي/سياحي,Entertainment & Tourism
+225,تجاري,Commercial
+225,ترفيهي/سياحي,Entertainment & Tourism
+225,رياضي,Sports
+225,سكني,Residential
+226,حكومي,Government
+226,رياضي,Sports
+227,ترفيهي/سياحي,Entertainment & Tourism
+227,حكومي,Government
+228,صحي,Healthcare
+229,تجاري,Commercial
+229,تعليمي,Education
+229,سكني,Residential
+229,صحي,Healthcare
+230,تجاري,Commercial
+230,سكني,Residential
+231,سكني,Residential
+232,ترفيهي/سياحي,Entertainment & Tourism
+233,ترفيهي/سياحي,Entertainment & Tourism
+233,حكومي,Government
+234,ترفيهي/سياحي,Entertainment & Tourism
+235,تجاري,Commercial
+235,ترفيهي/سياحي,Entertainment & Tourism
+236,تعليمي,Education
+236,حكومي,Government
+237,تعليمي,Education
+237,حكومي,Government
+238,ترفيهي/سياحي,Entertainment & Tourism
+238,سكني,Residential
+238,صحي,Healthcare
+239,حكومي,Government
+240,حكومي,Government
+240,رياضي,Sports
+241,ترفيهي/سياحي,Entertainment & Tourism
+241,حكومي,Government
+242,حكومي,Government
+243,ترفيهي/سياحي,Entertainment & Tourism
+243,حكومي,Government
+244,ترفيهي/سياحي,Entertainment & Tourism
+245,ترفيهي/سياحي,Entertainment & Tourism
+245,تعليمي,Education
+245,حكومي,Government
+245,رياضي,Sports
+246,حكومي,Government
+246,سكني,Residential
+246,صحي,Healthcare
+247,حكومي,Government
+247,سكني,Residential
+247,صحي,Healthcare
+248,تجاري,Commercial
+248,ترفيهي/سياحي,Entertainment & Tourism
+249,صناعي,Industrial
+250,تجاري,Commercial
+250,حكومي,Government
+251,حكومي,Government
+252,حكومي,Government
+253,حكومي,Government
+253,صحي,Healthcare
+254,حكومي,Government
+255,ترفيهي/سياحي,Entertainment & Tourism
+256,تعليمي,Education
+257,تعليمي,Education
+257,سكني,Residential
+258,تعليمي,Education
+258,سكني,Residential
+259,تعليمي,Education
+260,تعليمي,Education
+261,تعليمي,Education
+261,حكومي,Government
+261,صناعي,Industrial
+261,علمي,Scientific
+262,تعليمي,Education
+262,رياضي,Sports
+263,تعليمي,Education
+263,رياضي,Sports
+264,ترفيهي/سياحي,Entertainment & Tourism
+264,حكومي,Government
+264,رياضي,Sports
+265,سكني,Residential
+266,حكومي,Government
+266,صحي,Healthcare
+267,تعليمي,Education
+267,حكومي,Government
+267,صحي,Healthcare
+268,تعليمي,Education
+268,حكومي,Government
+268,صحي,Healthcare
+269,تعليمي,Education
+269,صحي,Healthcare
+270,حكومي,Government
+270,سكني,Residential
+271,حكومي,Government
+272,حكومي,Government
+273,حكومي,Government
+274,حكومي,Government
+275,حكومي,Government
+276,حكومي,Government
+277,حكومي,Government
+278,ترفيهي/سياحي,Entertainment & Tourism
+279,ترفيهي/سياحي,Entertainment & Tourism
+279,حكومي,Government
+280,تجاري,Commercial
+280,سكني,Residential
+281,تجاري,Commercial
+281,ترفيهي/سياحي,Entertainment & Tourism
+281,حكومي,Government
+281,سكني,Residential
+281,صحي,Healthcare
+282,ترفيهي/سياحي,Entertainment & Tourism
+282,حكومي,Government
+283,صحي,Healthcare
+284,حكومي,Government
+284,صحي,Healthcare
+285,حكومي,Government
+286,صحي,Healthcare
+287,تجاري,Commercial
+288,صناعي,Industrial
+289,حكومي,Government
+289,صحي,Healthcare
+290,تعليمي,Education
+290,صحي,Healthcare
+291,حكومي,Government
+292,حكومي,Government
+292,صحي,Healthcare
+293,صحي,Healthcare
+294,تجاري,Commercial
+294,تعليمي,Education
+294,صحي,Healthcare
+295,تعليمي,Education
+295,حكومي,Government
+295,صحي,Healthcare
+296,تجاري,Commercial
+297,ترفيهي/سياحي,Entertainment & Tourism
+298,صناعي,Industrial
+299,تعليمي,Education
+299,حكومي,Government
+300,تعليمي,Education
+300,حكومي,Government
+301,تعليمي,Education
+301,حكومي,Government
+302,تعليمي,Education
+303,تعليمي,Education
+303,حكومي,Government
+304,تجاري,Commercial
+305,تجاري,Commercial
+306,تجاري,Commercial
+307,ترفيهي/سياحي,Entertainment & Tourism
+308,ترفيهي/سياحي,Entertainment & Tourism
+309,تجاري,Commercial
+310,صناعي,Industrial
+311,ترفيهي/سياحي,Entertainment & Tourism
+311,رياضي,Sports
+312,حكومي,Government
+312,ديني/خيري,Religious & Charity
+312,علمي,Scientific
+313,تجاري,Commercial
+313,سكني,Residential
+314,تجاري,Commercial
+314,ترفيهي/سياحي,Entertainment & Tourism
+315,تجاري,Commercial
+316,تجاري,Commercial
+316,ترفيهي/سياحي,Entertainment & Tourism
+317,ترفيهي/سياحي,Entertainment & Tourism
+318,تجاري,Commercial
+319,تجاري,Commercial
+319,ترفيهي/سياحي,Entertainment & Tourism
+320,ترفيهي/سياحي,Entertainment & Tourism
+320,حكومي,Government
+321,سكني,Residential
+322,ترفيهي/سياحي,Entertainment & Tourism
+323,تجاري,Commercial
+324,صناعي,Industrial
+325,تجاري,Commercial
+326,تجاري,Commercial
+327,تجاري,Commercial
+328,تجاري,Commercial
+328,ترفيهي/سياحي,Entertainment & Tourism
+329,تجاري,Commercial
+330,تجاري,Commercial
+330,ترفيهي/سياحي,Entertainment & Tourism
+331,حكومي,Government
+332,صناعي,Industrial
+333,ترفيهي/سياحي,Entertainment & Tourism
+334,تجاري,Commercial
+335,ترفيهي/سياحي,Entertainment & Tourism
+336,ترفيهي/سياحي,Entertainment & Tourism
+337,تجاري,Commercial
+338,تجاري,Commercial
+339,تجاري,Commercial
+340,تجاري,Commercial
+340,سكني,Residential
+341,تجاري,Commercial
+342,تجاري,Commercial
+343,تجاري,Commercial
+343,سكني,Residential
+344,صناعي,Industrial
+345,تعليمي,Education
+345,سكني,Residential
+346,ترفيهي/سياحي,Entertainment & Tourism
+346,حكومي,Government
+347,تجاري,Commercial
+348,تجاري,Commercial
+349,سكني,Residential
+350,سكني,Residential
+351,حكومي,Government
+351,سكني,Residential
+352,تجاري,Commercial
+353,تعليمي,Education
+353,حكومي,Government
+354,تجاري,Commercial
+355,تجاري,Commercial
+355,سكني,Residential
+356,تجاري,Commercial
+357,تجاري,Commercial
+358,سكني,Residential
+359,تجاري,Commercial
+360,تجاري,Commercial
+361,تجاري,Commercial
+362,تجاري,Commercial
+363,سكني,Residential
+364,سكني,Residential
+365,تجاري,Commercial
+366,تجاري,Commercial
+367,تجاري,Commercial
+368,تجاري,Commercial
+369,سكني,Residential
+370,تجاري,Commercial
+371,ديني/خيري,Religious & Charity
+372,تجاري,Commercial
+373,تجاري,Commercial
+373,سكني,Residential
+374,سكني,Residential
+375,ترفيهي/سياحي,Entertainment & Tourism
+376,سكني,Residential
+377,سكني,Residential
+378,تجاري,Commercial
+379,سكني,Residential
+380,حكومي,Government
+381,ترفيهي/سياحي,Entertainment & Tourism
+381,سكني,Residential
+382,سكني,Residential
+383,تجاري,Commercial
+383,سكني,Residential
+384,تجاري,Commercial
+384,حكومي,Government
+384,سكني,Residential
+385,تجاري,Commercial
+386,تجاري,Commercial
+387,سكني,Residential
+388,سكني,Residential
+389,تجاري,Commercial
+390,حكومي,Government
+391,حكومي,Government
+392,ترفيهي/سياحي,Entertainment & Tourism
+392,سكني,Residential
+393,ترفيهي/سياحي,Entertainment & Tourism
+393,حكومي,Government
+394,سكني,Residential
+395,تجاري,Commercial
+396,تجاري,Commercial
+397,سكني,Residential
+398,سكني,Residential
+399,سكني,Residential
+400,تجاري,Commercial
+400,سكني,Residential
+401,تجاري,Commercial
+401,سكني,Residential
+402,سكني,Residential
+403,تجاري,Commercial
+403,حكومي,Government
+404,سكني,Residential
+405,تجاري,Commercial
+406,حكومي,Government
+406,سكني,Residential
+407,حكومي,Government
+408,تجاري,Commercial
+409,سكني,Residential
+410,سكني,Residential
+411,تجاري,Commercial
+412,سكني,Residential
+413,حكومي,Government
+413,صحي,Healthcare
+414,حكومي,Government
+414,صحي,Healthcare
+415,تجاري,Commercial
+415,حكومي,Government
+416,تجاري,Commercial
+417,تجاري,Commercial
+418,تجاري,Commercial
+418,سكني,Residential
+419,سكني,Residential
+420,ترفيهي/سياحي,Entertainment & Tourism
+420,حكومي,Government
+421,حكومي,Government
+422,سكني,Residential
+423,تجاري,Commercial
+424,تجاري,Commercial
+425,تجاري,Commercial
+426,حكومي,Government
+427,تجاري,Commercial
+428,تجاري,Commercial
+428,سكني,Residential
+429,حكومي,Government
+430,حكومي,Government
+431,حكومي,Government
+432,حكومي,Government
+433,حكومي,Government
+434,تجاري,Commercial
+435,تجاري,Commercial
+435,سكني,Residential
+436,تجاري,Commercial
+437,تجاري,Commercial
+438,تجاري,Commercial
+438,حكومي,Government
+439,تجاري,Commercial
+440,تجاري,Commercial
+441,تجاري,Commercial
+442,تجاري,Commercial
+443,حكومي,Government
+444,تجاري,Commercial
+445,ترفيهي/سياحي,Entertainment & Tourism
+446,سكني,Residential
+447,تجاري,Commercial
+448,ترفيهي/سياحي,Entertainment & Tourism
+448,تعليمي,Education
+448,حكومي,Government
+448,سكني,Residential
+448,صحي,Healthcare
+449,سكني,Residential
+450,تجاري,Commercial
+451,تجاري,Commercial
+452,رياضي,Sports
+453,تجاري,Commercial
+453,سكني,Residential
+454,تجاري,Commercial
+454,ترفيهي/سياحي,Entertainment & Tourism
+455,سكني,Residential
+456,سكني,Residential
+457,تجاري,Commercial
+458,تجاري,Commercial
+459,تجاري,Commercial
+459,ترفيهي/سياحي,Entertainment & Tourism
+460,سكني,Residential
+461,حكومي,Government
+462,تجاري,Commercial
+463,ترفيهي/سياحي,Entertainment & Tourism
+463,حكومي,Government
+464,تجاري,Commercial
+465,ترفيهي/سياحي,Entertainment & Tourism
+466,حكومي,Government
+467,تجاري,Commercial
+467,سكني,Residential
+468,ترفيهي/سياحي,Entertainment & Tourism
+468,حكومي,Government
+469,ترفيهي/سياحي,Entertainment & Tourism
+469,حكومي,Government
+470,حكومي,Government
+471,حكومي,Government
+472,تعليمي,Education
+472,حكومي,Government
+473,ترفيهي/سياحي,Entertainment & Tourism
+474,ترفيهي/سياحي,Entertainment & Tourism
+475,ترفيهي/سياحي,Entertainment & Tourism
+476,تجاري,Commercial
+476,سكني,Residential
+477,سكني,Residential
+478,ترفيهي/سياحي,Entertainment & Tourism
+479,ترفيهي/سياحي,Entertainment & Tourism
+480,ترفيهي/سياحي,Entertainment & Tourism
+481,ترفيهي/سياحي,Entertainment & Tourism
+482,ترفيهي/سياحي,Entertainment & Tourism
+483,ترفيهي/سياحي,Entertainment & Tourism
+484,تجاري,Commercial
+484,سكني,Residential
+484,صحي,Healthcare
+485,ترفيهي/سياحي,Entertainment & Tourism
+485,رياضي,Sports
+485,سكني,Residential
+485,صحي,Healthcare
+486,ترفيهي/سياحي,Entertainment & Tourism
+486,حكومي,Government
+487,تجاري,Commercial
+487,ترفيهي/سياحي,Entertainment & Tourism
+487,حكومي,Government
+488,ترفيهي/سياحي,Entertainment & Tourism
+488,حكومي,Government
+488,علمي,Scientific
+489,تجاري,Commercial
+489,ديني/خيري,Religious & Charity
+489,سكني,Residential
+490,حكومي,Government
+491,تجاري,Commercial
+491,ترفيهي/سياحي,Entertainment & Tourism
+491,حكومي,Government
+492,تجاري,Commercial
+492,سكني,Residential
+493,ترفيهي/سياحي,Entertainment & Tourism
+493,سكني,Residential
+493,صحي,Healthcare
+494,حكومي,Government
+495,صحي,Healthcare
+496,تجاري,Commercial
+496,حكومي,Government
+496,صحي,Healthcare
+497,حكومي,Government
+497,صحي,Healthcare
+498,ديني/خيري,Religious & Charity
+499,حكومي,Government
+500,حكومي,Government
+501,حكومي,Government
+502,حكومي,Government
+503,حكومي,Government
+504,تجاري,Commercial
+505,حكومي,Government
+506,حكومي,Government
+507,ديني/خيري,Religious & Charity
+507,علمي,Scientific
+508,ترفيهي/سياحي,Entertainment & Tourism
+508,حكومي,Government
+509,ديني/خيري,Religious & Charity
+510,حكومي,Government
+511,حكومي,Government
+512,حكومي,Government
+513,ترفيهي/سياحي,Entertainment & Tourism
+513,حكومي,Government
+514,حكومي,Government
+515,حكومي,Government
+516,ترفيهي/سياحي,Entertainment & Tourism
+517,حكومي,Government
+518,حكومي,Government
+519,حكومي,Government
+520,حكومي,Government
+521,حكومي,Government
+522,حكومي,Government
+523,حكومي,Government
+524,حكومي,Government
+525,حكومي,Government
+526,حكومي,Government
+527,حكومي,Government
+528,حكومي,Government
+529,حكومي,Government
+530,حكومي,Government
+531,حكومي,Government
+532,حكومي,Government
+533,حكومي,Government
+534,حكومي,Government
+535,حكومي,Government
+536,تجاري,Commercial
+537,تجاري,Commercial
+537,سكني,Residential
+538,سكني,Residential
+539,حكومي,Government
+539,سكني,Residential
+540,سكني,Residential
+541,ديني/خيري,Religious & Charity
+541,سكني,Residential
+542,سكني,Residential
+543,تعليمي,Education
+543,سكني,Residential
+544,سكني,Residential
+545,ديني/خيري,Religious & Charity
+546,حكومي,Government
+547,حكومي,Government
+548,حكومي,Government
+548,ديني/خيري,Religious & Charity
+549,تجاري,Commercial
+550,تجاري,Commercial
+550,ترفيهي/سياحي,Entertainment & Tourism
+551,صناعي,Industrial
+552,حكومي,Government
+552,صناعي,Industrial
+553,تجاري,Commercial
+553,ترفيهي/سياحي,Entertainment & Tourism
+554,ترفيهي/سياحي,Entertainment & Tourism
+554,حكومي,Government
+555,صحي,Healthcare
+556,تجاري,Commercial
+556,صحي,Healthcare
+557,تعليمي,Education
+557,حكومي,Government
+557,صحي,Healthcare
+558,تجاري,Commercial
+558,صحي,Healthcare
+559,تجاري,Commercial
+559,صناعي,Industrial
+560,حكومي,Government
+561,حكومي,Government
+562,تعليمي,Education
+562,حكومي,Government
+563,حكومي,Government
+563,رياضي,Sports
+564,حكومي,Government
+565,تجاري,Commercial
+566,حكومي,Government
+567,تجاري,Commercial
+568,تجاري,Commercial
+568,ترفيهي/سياحي,Entertainment & Tourism
+569,تجاري,Commercial
+569,سكني,Residential
+569,صناعي,Industrial
+570,ترفيهي/سياحي,Entertainment & Tourism
+570,سكني,Residential
+571,تجاري,Commercial
+571,ترفيهي/سياحي,Entertainment & Tourism
+572,تجاري,Commercial
+572,ترفيهي/سياحي,Entertainment & Tourism
+572,حكومي,Government
+573,تجاري,Commercial
+574,سكني,Residential
+575,سكني,Residential
+576,سكني,Residential
+577,حكومي,Government
+577,ديني/خيري,Religious & Charity
+578,ديني/خيري,Religious & Charity
+579,ديني/خيري,Religious & Charity
+580,ديني/خيري,Religious & Charity
+581,ديني/خيري,Religious & Charity
+582,علمي,Scientific
+583,تعليمي,Education
+584,تعليمي,Education
+584,حكومي,Government
+584,صحي,Healthcare
+585,تعليمي,Education
+585,حكومي,Government
+585,صحي,Healthcare
+585,علمي,Scientific
+586,تعليمي,Education
+586,علمي,Scientific
+587,تعليمي,Education
+587,حكومي,Government
+588,تعليمي,Education
+588,حكومي,Government
+589,تجاري,Commercial
+589,سكني,Residential
+589,صحي,Healthcare
+590,سكني,Residential
+591,ترفيهي/سياحي,Entertainment & Tourism
+592,تجاري,Commercial
+592,حكومي,Government
+592,سكني,Residential
+593,تجاري,Commercial
+594,ترفيهي/سياحي,Entertainment & Tourism
+594,سكني,Residential
+595,ترفيهي/سياحي,Entertainment & Tourism
+596,ترفيهي/سياحي,Entertainment & Tourism
+597,ترفيهي/سياحي,Entertainment & Tourism
+598,تجاري,Commercial
+599,تجاري,Commercial
+600,تجاري,Commercial
+600,ترفيهي/سياحي,Entertainment & Tourism
+600,سكني,Residential
+600,صحي,Healthcare
+601,ترفيهي/سياحي,Entertainment & Tourism
+602,حكومي,Government
+602,ديني/خيري,Religious & Charity
+603,حكومي,Government
+604,حكومي,Government
+605,حكومي,Government
+606,حكومي,Government
+607,حكومي,Government
+608,حكومي,Government
+609,حكومي,Government
+610,حكومي,Government
+611,تجاري,Commercial
+612,سكني,Residential
+613,ترفيهي/سياحي,Entertainment & Tourism
+613,رياضي,Sports
+614,تجاري,Commercial
+614,سكني,Residential
+615,ترفيهي/سياحي,Entertainment & Tourism
+616,ترفيهي/سياحي,Entertainment & Tourism
+617,ترفيهي/سياحي,Entertainment & Tourism
+618,سكني,Residential
+619,تجاري,Commercial
+619,ترفيهي/سياحي,Entertainment & Tourism
+620,حكومي,Government
+621,تجاري,Commercial
+621,سكني,Residential
+622,ترفيهي/سياحي,Entertainment & Tourism
+622,حكومي,Government
+623,سكني,Residential
+624,ترفيهي/سياحي,Entertainment & Tourism
+624,حكومي,Government
+625,ترفيهي/سياحي,Entertainment & Tourism
+626,ترفيهي/سياحي,Entertainment & Tourism
+626,حكومي,Government
+627,ترفيهي/سياحي,Entertainment & Tourism
+628,ترفيهي/سياحي,Entertainment & Tourism
+628,حكومي,Government
+629,ترفيهي/سياحي,Entertainment & Tourism
+629,حكومي,Government
+630,تجاري,Commercial
+630,ترفيهي/سياحي,Entertainment & Tourism
+630,حكومي,Government
+631,تجاري,Commercial
+632,ترفيهي/سياحي,Entertainment & Tourism
+633,سكني,Residential
+634,تعليمي,Education
+634,علمي,Scientific
+635,سكني,Residential
+636,سكني,Residential
+637,سكني,Residential
+638,سكني,Residential
+639,سكني,Residential
+640,تجاري,Commercial
+640,سكني,Residential
+641,تجاري,Commercial
+641,سكني,Residential
+642,تجاري,Commercial
+643,ترفيهي/سياحي,Entertainment & Tourism
+643,سكني,Residential
+644,ديني/خيري,Religious & Charity
+645,ترفيهي/سياحي,Entertainment & Tourism
+645,تعليمي,Education
+645,حكومي,Government
+645,صحي,Healthcare
+646,سكني,Residential
+647,تجاري,Commercial
+648,تجاري,Commercial
+649,تجاري,Commercial
+650,تجاري,Commercial
+651,حكومي,Government
+652,حكومي,Government
+653,تجاري,Commercial
+653,حكومي,Government
+653,سكني,Residential
+654,حكومي,Government
+654,سكني,Residential
+655,تجاري,Commercial
+655,سكني,Residential
+656,ترفيهي/سياحي,Entertainment & Tourism
+657,سكني,Residential
+658,تجاري,Commercial
+659,سكني,Residential
+660,تجاري,Commercial
+660,ترفيهي/سياحي,Entertainment & Tourism
+660,سكني,Residential
+661,سكني,Residential
+662,تجاري,Commercial
+662,سكني,Residential
+663,سكني,Residential
+664,سكني,Residential
+665,تجاري,Commercial
+666,سكني,Residential
+667,تجاري,Commercial
+668,تجاري,Commercial
+669,تجاري,Commercial
+669,سكني,Residential
+670,سكني,Residential
+671,تجاري,Commercial
+671,سكني,Residential
+672,تجاري,Commercial
+672,ترفيهي/سياحي,Entertainment & Tourism
+673,سكني,Residential
+674,تجاري,Commercial
+675,تجاري,Commercial
+676,صناعي,Industrial
+677,ترفيهي/سياحي,Entertainment & Tourism
+677,سكني,Residential
+678,سكني,Residential
+679,تجاري,Commercial
+679,سكني,Residential
+680,تجاري,Commercial
+681,تجاري,Commercial
+682,تجاري,Commercial
+683,ديني/خيري,Religious & Charity
+684,سكني,Residential
+685,ترفيهي/سياحي,Entertainment & Tourism
+685,سكني,Residential
+686,سكني,Residential
+687,تجاري,Commercial
+688,سكني,Residential
+689,تجاري,Commercial
+690,ترفيهي/سياحي,Entertainment & Tourism
+691,تجاري,Commercial
+691,ترفيهي/سياحي,Entertainment & Tourism
+692,تجاري,Commercial
+693,تجاري,Commercial
+694,ترفيهي/سياحي,Entertainment & Tourism
+694,سكني,Residential
+695,سكني,Residential
+696,سكني,Residential
+697,تجاري,Commercial
+698,ترفيهي/سياحي,Entertainment & Tourism
+699,حكومي,Government
+700,تجاري,Commercial
+701,سكني,Residential
+702,تجاري,Commercial
+702,ترفيهي/سياحي,Entertainment & Tourism
+703,سكني,Residential
+704,ترفيهي/سياحي,Entertainment & Tourism
+704,تعليمي,Education
+704,حكومي,Government
+705,حكومي,Government
+706,تجاري,Commercial
+707,ترفيهي/سياحي,Entertainment & Tourism
+708,تجاري,Commercial
+709,تجاري,Commercial
+710,سكني,Residential
+711,تجاري,Commercial
+712,تجاري,Commercial
+712,تعليمي,Education
+712,حكومي,Government
+712,ديني/خيري,Religious & Charity
+712,سكني,Residential
+712,صحي,Healthcare
+713,تجاري,Commercial
+714,تجاري,Commercial
+714,سكني,Residential
+715,تجاري,Commercial
+716,تجاري,Commercial
+716,ترفيهي/سياحي,Entertainment & Tourism
+717,تجاري,Commercial
+718,تجاري,Commercial
+719,تجاري,Commercial
+720,تجاري,Commercial
+721,ترفيهي/سياحي,Entertainment & Tourism
+722,تجاري,Commercial
+723,سكني,Residential
+724,ديني/خيري,Religious & Charity
+725,ديني/خيري,Religious & Charity
+726,حكومي,Government
+727,ترفيهي/سياحي,Entertainment & Tourism
+727,حكومي,Government
+728,ترفيهي/سياحي,Entertainment & Tourism
+729,تجاري,Commercial
+730,تجاري,Commercial
+731,تجاري,Commercial
+732,سكني,Residential
+733,ترفيهي/سياحي,Entertainment & Tourism
+734,تجاري,Commercial
+734,سكني,Residential
+735,تجاري,Commercial
+735,سكني,Residential
+736,تجاري,Commercial
+737,ترفيهي/سياحي,Entertainment & Tourism
+738,تجاري,Commercial
+738,حكومي,Government
+738,ديني/خيري,Religious & Charity
+738,رياضي,Sports
+738,سكني,Residential
+739,ترفيهي/سياحي,Entertainment & Tourism
+739,حكومي,Government
+739,رياضي,Sports
+740,حكومي,Government
+741,حكومي,Government
+742,حكومي,Government
+743,حكومي,Government
+744,تجاري,Commercial
+745,تجاري,Commercial
+746,تجاري,Commercial
+747,تجاري,Commercial
+748,تجاري,Commercial
+749,سكني,Residential
+750,تجاري,Commercial
+751,حكومي,Government
+752,تعليمي,Education
+753,تجاري,Commercial
+753,تعليمي,Education
+753,ديني/خيري,Religious & Charity
+753,سكني,Residential
+753,صحي,Healthcare
+754,تجاري,Commercial
+754,صناعي,Industrial
+755,صناعي,Industrial
+756,حكومي,Government
+756,صناعي,Industrial
+757,سكني,Residential
+758,تجاري,Commercial
+758,حكومي,Government
+759,تجاري,Commercial
+759,ترفيهي/سياحي,Entertainment & Tourism
+759,ديني/خيري,Religious & Charity
+759,سكني,Residential
+760,حكومي,Government
+760,سكني,Residential
+761,سكني,Residential
+762,تجاري,Commercial
+762,سكني,Residential
+763,سكني,Residential
+764,سكني,Residential
+765,سكني,Residential
+766,تجاري,Commercial
+767,تجاري,Commercial
+767,ترفيهي/سياحي,Entertainment & Tourism
+767,ديني/خيري,Religious & Charity
+767,سكني,Residential
+768,سكني,Residential
+769,حكومي,Government
+770,حكومي,Government
+771,حكومي,Government
+772,حكومي,Government
+773,حكومي,Government
+774,ترفيهي/سياحي,Entertainment & Tourism
+774,حكومي,Government
+774,سكني,Residential
+775,حكومي,Government
+776,حكومي,Government
+777,تجاري,Commercial
+778,ترفيهي/سياحي,Entertainment & Tourism
+779,تجاري,Commercial
+780,صحي,Healthcare
+781,تجاري,Commercial
+782,تجاري,Commercial
+783,تجاري,Commercial
+784,تجاري,Commercial
+785,تجاري,Commercial
+786,تجاري,Commercial
+787,سكني,Residential
+788,سكني,Residential
+789,تجاري,Commercial
+789,ترفيهي/سياحي,Entertainment & Tourism
+790,حكومي,Government
+791,تجاري,Commercial
+792,سكني,Residential
+793,سكني,Residential
+794,سكني,Residential
+795,سكني,Residential
+796,تجاري,Commercial
+797,تجاري,Commercial
+798,سكني,Residential
+799,حكومي,Government
+800,تجاري,Commercial
+801,تجاري,Commercial
+802,سكني,Residential
+803,تجاري,Commercial
+804,تجاري,Commercial
+805,تجاري,Commercial
+806,ترفيهي/سياحي,Entertainment & Tourism
+807,تجاري,Commercial
+808,تجاري,Commercial
+809,تجاري,Commercial
+810,تجاري,Commercial
+811,سكني,Residential
+812,تجاري,Commercial
+813,تجاري,Commercial
+814,تجاري,Commercial
+815,تجاري,Commercial
+816,تجاري,Commercial
+817,تجاري,Commercial
+818,تجاري,Commercial
+819,ديني/خيري,Religious & Charity
+820,تجاري,Commercial
+821,تجاري,Commercial
+821,سكني,Residential
+822,تجاري,Commercial
+823,حكومي,Government
+824,تجاري,Commercial
+825,حكومي,Government
+826,تجاري,Commercial
+827,حكومي,Government
+828,ترفيهي/سياحي,Entertainment & Tourism
+829,ديني/خيري,Religious & Charity
+830,تجاري,Commercial
+831,ديني/خيري,Religious & Charity
+832,حكومي,Government
+833,ترفيهي/سياحي,Entertainment & Tourism
+834,سكني,Residential
+835,تجاري,Commercial
+836,ترفيهي/سياحي,Entertainment & Tourism
+836,حكومي,Government
+837,ديني/خيري,Religious & Charity
+838,تجاري,Commercial
+838,ترفيهي/سياحي,Entertainment & Tourism
+838,سكني,Residential
+839,حكومي,Government
+839,سكني,Residential
+840,تجاري,Commercial
+840,صناعي,Industrial
+841,تجاري,Commercial
+842,سكني,Residential
+843,ترفيهي/سياحي,Entertainment & Tourism
+843,حكومي,Government
+844,تجاري,Commercial
+845,تجاري,Commercial
+845,سكني,Residential
+846,حكومي,Government
+847,حكومي,Government
+848,حكومي,Government
+849,حكومي,Government
+850,حكومي,Government
+851,حكومي,Government
+852,حكومي,Government
+853,حكومي,Government
+854,حكومي,Government
+855,تجاري,Commercial
+856,ترفيهي/سياحي,Entertainment & Tourism
+856,حكومي,Government
+856,سكني,Residential
+857,تجاري,Commercial
+857,تعليمي,Education
+858,تعليمي,Education
+858,صحي,Healthcare
+858,علمي,Scientific
+859,تجاري,Commercial
+859,تعليمي,Education
+860,تجاري,Commercial
+860,تعليمي,Education
+861,تعليمي,Education
+862,تجاري,Commercial
+862,تعليمي,Education
+863,تجاري,Commercial
+863,تعليمي,Education
+864,تجاري,Commercial
+864,تعليمي,Education
+865,تجاري,Commercial
+865,تعليمي,Education
+866,تعليمي,Education
+867,تعليمي,Education
+868,تعليمي,Education
+869,تعليمي,Education
+870,حكومي,Government
+870,سكني,Residential
+870,علمي,Scientific
+871,تعليمي,Education
+872,تعليمي,Education
+873,تعليمي,Education
+873,حكومي,Government
+874,تعليمي,Education
+875,تعليمي,Education
+876,تعليمي,Education
+877,تعليمي,Education
+877,حكومي,Government
+878,تعليمي,Education
+878,حكومي,Government
+879,تعليمي,Education
+879,حكومي,Government
+880,سكني,Residential
+881,تجاري,Commercial
+881,سكني,Residential
+882,سكني,Residential
+883,سكني,Residential
+884,تجاري,Commercial
+885,تجاري,Commercial
+886,تجاري,Commercial
+887,سكني,Residential
+888,تجاري,Commercial
+889,تجاري,Commercial
+890,تجاري,Commercial
+890,ترفيهي/سياحي,Entertainment & Tourism
+891,ترفيهي/سياحي,Entertainment & Tourism
+891,حكومي,Government
+892,سكني,Residential
+893,تجاري,Commercial
+894,تجاري,Commercial
+895,سكني,Residential
+896,ترفيهي/سياحي,Entertainment & Tourism
+897,ترفيهي/سياحي,Entertainment & Tourism
+898,تجاري,Commercial
+899,تجاري,Commercial
+900,تجاري,Commercial
+901,تجاري,Commercial
+901,ترفيهي/سياحي,Entertainment & Tourism
+902,تجاري,Commercial
+902,ترفيهي/سياحي,Entertainment & Tourism
+903,تجاري,Commercial
+903,رياضي,Sports
+904,سكني,Residential
+905,حكومي,Government
+906,حكومي,Government
+906,ديني/خيري,Religious & Charity
+907,ترفيهي/سياحي,Entertainment & Tourism
+907,سكني,Residential
+908,تجاري,Commercial
+908,سكني,Residential
+909,حكومي,Government
+910,حكومي,Government
+911,حكومي,Government
+912,حكومي,Government
+913,حكومي,Government
+914,تجاري,Commercial
+915,تعليمي,Education
+916,تجاري,Commercial
+917,تعليمي,Education
+918,ترفيهي/سياحي,Entertainment & Tourism
+919,تعليمي,Education
+920,تجاري,Commercial
+920,سكني,Residential
+921,تجاري,Commercial
+922,تجاري,Commercial
+922,ديني/خيري,Religious & Charity
+922,سكني,Residential
+923,حكومي,Government
+923,صحي,Healthcare
+924,حكومي,Government
+925,تعليمي,Education
+926,حكومي,Government
+926,صحي,Healthcare
+927,حكومي,Government
+928,حكومي,Government
+929,حكومي,Government
+930,حكومي,Government
+931,حكومي,Government
+932,حكومي,Government
+933,تجاري,Commercial
+934,تجاري,Commercial
+935,تجاري,Commercial
+936,صحي,Healthcare
+937,حكومي,Government
+938,حكومي,Government
+939,حكومي,Government
+940,حكومي,Government
+941,حكومي,Government
+942,تجاري,Commercial
+942,سكني,Residential
+943,سكني,Residential
+944,تعليمي,Education
+945,تعليمي,Education
+946,تعليمي,Education
+947,سكني,Residential
+948,حكومي,Government
+949,تعليمي,Education
+950,حكومي,Government
+950,صناعي,Industrial
+951,تعليمي,Education
+952,تجاري,Commercial
+953,تجاري,Commercial
+954,تجاري,Commercial
+955,حكومي,Government
+956,حكومي,Government
+957,تعليمي,Education
+957,حكومي,Government
+958,تجاري,Commercial
+959,تجاري,Commercial
+960,حكومي,Government
+961,حكومي,Government
+962,ترفيهي/سياحي,Entertainment & Tourism
+962,تعليمي,Education
+963,ترفيهي/سياحي,Entertainment & Tourism
+964,ترفيهي/سياحي,Entertainment & Tourism
+964,حكومي,Government
+965,ترفيهي/سياحي,Entertainment & Tourism
+965,تعليمي,Education
+965,حكومي,Government
+966,ترفيهي/سياحي,Entertainment & Tourism
+967,ترفيهي/سياحي,Entertainment & Tourism
+967,حكومي,Government
+968,ترفيهي/سياحي,Entertainment & Tourism
+968,حكومي,Government
+969,ترفيهي/سياحي,Entertainment & Tourism
+970,ترفيهي/سياحي,Entertainment & Tourism
+970,تعليمي,Education
+970,حكومي,Government
+971,حكومي,Government
+972,ترفيهي/سياحي,Entertainment & Tourism
+972,حكومي,Government
+973,ترفيهي/سياحي,Entertainment & Tourism
+973,حكومي,Government
+974,ترفيهي/سياحي,Entertainment & Tourism
+975,ترفيهي/سياحي,Entertainment & Tourism
+976,ترفيهي/سياحي,Entertainment & Tourism
+976,حكومي,Government
+977,ترفيهي/سياحي,Entertainment & Tourism
+977,حكومي,Government
+978,حكومي,Government
+979,حكومي,Government
+980,حكومي,Government
+981,حكومي,Government
+982,حكومي,Government
+983,حكومي,Government
+984,حكومي,Government
+985,ديني/خيري,Religious & Charity
+986,حكومي,Government
+987,حكومي,Government
+988,ترفيهي/سياحي,Entertainment & Tourism
+988,حكومي,Government
+989,ترفيهي/سياحي,Entertainment & Tourism
+990,سكني,Residential
+991,تجاري,Commercial
+992,صحي,Healthcare
+993,سكني,Residential
+994,سكني,Residential
+995,سكني,Residential
+996,سكني,Residential
+997,سكني,Residential
+998,تجاري,Commercial
+999,صحي,Healthcare
+1000,تجاري,Commercial
+1000,سكني,Residential
+1001,ترفيهي/سياحي,Entertainment & Tourism
+1002,تجاري,Commercial
+1002,سكني,Residential
+1003,ترفيهي/سياحي,Entertainment & Tourism
+1003,علمي,Scientific
+1004,تجاري,Commercial
+1004,سكني,Residential
+1005,سكني,Residential
+1006,تجاري,Commercial
+1006,سكني,Residential
+1007,حكومي,Government
+1008,تجاري,Commercial
+1008,سكني,Residential
+1009,حكومي,Government
+1010,سكني,Residential
+1011,سكني,Residential
+1012,تجاري,Commercial
+1012,سكني,Residential
+1012,صناعي,Industrial
+1013,سكني,Residential
+1014,تعليمي,Education
+1014,رياضي,Sports
+1015,ترفيهي/سياحي,Entertainment & Tourism
+1016,تجاري,Commercial
+1016,ترفيهي/سياحي,Entertainment & Tourism
+1017,تجاري,Commercial
+1017,سكني,Residential
+1018,تعليمي,Education
+1018,سكني,Residential
+1018,صحي,Healthcare
+1019,سكني,Residential
+1020,تجاري,Commercial
+1020,سكني,Residential
+1021,تجاري,Commercial
+1022,تجاري,Commercial
+1022,سكني,Residential
+1023,سكني,Residential
+1024,تعليمي,Education
+1025,تجاري,Commercial
+1026,تعليمي,Education
+1026,حكومي,Government
+1026,صحي,Healthcare
+1027,تعليمي,Education
+1027,حكومي,Government
+1027,صحي,Healthcare
+1028,سكني,Residential
+1029,سكني,Residential
+1030,تجاري,Commercial
+1030,سكني,Residential
+1031,صناعي,Industrial
+1032,حكومي,Government
+1032,صحي,Healthcare
+1033,حكومي,Government
+1033,صحي,Healthcare
+1034,صناعي,Industrial
+1035,سكني,Residential
+1036,سكني,Residential
+1037,سكني,Residential
+1038,تجاري,Commercial
+1038,سكني,Residential
+1039,تجاري,Commercial
+1039,سكني,Residential
+1040,سكني,Residential
+1041,سكني,Residential
+1042,تجاري,Commercial
+1042,ترفيهي/سياحي,Entertainment & Tourism
+1043,حكومي,Government
+1043,صناعي,Industrial
+1044,تجاري,Commercial
+1045,تجاري,Commercial
+1046,تجاري,Commercial
+1047,سكني,Residential
+1048,تجاري,Commercial
+1048,ترفيهي/سياحي,Entertainment & Tourism
+1048,تعليمي,Education
+1048,رياضي,Sports
+1048,سكني,Residential
+1048,صحي,Healthcare
+1049,تجاري,Commercial
+1050,تجاري,Commercial
+1051,تجاري,Commercial
+1052,تجاري,Commercial
+1053,ترفيهي/سياحي,Entertainment & Tourism
+1054,تجاري,Commercial
+1055,تجاري,Commercial
+1055,ترفيهي/سياحي,Entertainment & Tourism
+1056,تجاري,Commercial
+1056,سكني,Residential
+1057,تجاري,Commercial
+1057,سكني,Residential
+1058,سكني,Residential
+1059,صحي,Healthcare
+1060,صناعي,Industrial
+1061,صناعي,Industrial
+1062,صناعي,Industrial
+1063,سكني,Residential
+1064,تجاري,Commercial
+1064,سكني,Residential
+1065,صناعي,Industrial
+1066,تجاري,Commercial
+1067,سكني,Residential
+1068,سكني,Residential
+1069,سكني,Residential
+1070,تجاري,Commercial
+1071,تجاري,Commercial
+1071,سكني,Residential
+1072,ترفيهي/سياحي,Entertainment & Tourism
+1073,تجاري,Commercial
+1074,سكني,Residential
+1075,تجاري,Commercial
+1075,سكني,Residential
+1076,تجاري,Commercial
+1076,سكني,Residential
+1077,تجاري,Commercial
+1077,سكني,Residential
+1078,تجاري,Commercial
+1079,حكومي,Government
+1079,صحي,Healthcare
+1080,تعليمي,Education
+1081,تجاري,Commercial
+1081,صحي,Healthcare
+1082,صناعي,Industrial
+1083,تجاري,Commercial
+1084,تجاري,Commercial
+1085,تجاري,Commercial
+1085,ترفيهي/سياحي,Entertainment & Tourism
+1086,تجاري,Commercial
+1086,ترفيهي/سياحي,Entertainment & Tourism
+1087,تجاري,Commercial
+1088,تجاري,Commercial
+1089,تجاري,Commercial
+1090,تجاري,Commercial
+1091,تجاري,Commercial
+1092,تجاري,Commercial
+1093,صناعي,Industrial
+1094,صناعي,Industrial
+1095,تجاري,Commercial
+1096,ترفيهي/سياحي,Entertainment & Tourism
+1096,حكومي,Government
+1096,رياضي,Sports
+1097,سكني,Residential
+1098,سكني,Residential
+1099,سكني,Residential
+1100,ترفيهي/سياحي,Entertainment & Tourism
+1101,سكني,Residential
+1102,سكني,Residential
+1103,حكومي,Government
+1104,ترفيهي/سياحي,Entertainment & Tourism
+1105,حكومي,Government
+1106,صناعي,Industrial
+1107,حكومي,Government
+1108,حكومي,Government
+1108,صناعي,Industrial
+1109,صناعي,Industrial
+1110,حكومي,Government
+1111,حكومي,Government
+1112,حكومي,Government
+1112,صناعي,Industrial
+1113,حكومي,Government
+1113,صناعي,Industrial
+1114,حكومي,Government
+1114,صناعي,Industrial
+1115,صناعي,Industrial
+1116,حكومي,Government
+1116,صناعي,Industrial
+1117,صناعي,Industrial
+1118,صناعي,Industrial
+1119,صناعي,Industrial
+1120,حكومي,Government
+1121,حكومي,Government
+1122,حكومي,Government
+1123,حكومي,Government
+1124,حكومي,Government
+1125,صناعي,Industrial
+1126,صناعي,Industrial
+1127,حكومي,Government
+1127,سكني,Residential
+1128,حكومي,Government
+1129,سكني,Residential
+1130,ترفيهي/سياحي,Entertainment & Tourism
+1130,حكومي,Government
+1131,تعليمي,Education
+1132,تعليمي,Education
+1133,تعليمي,Education
+1134,تعليمي,Education
+1135,تعليمي,Education
+1136,تجاري,Commercial
+1136,ترفيهي/سياحي,Entertainment & Tourism
+1136,تعليمي,Education
+1136,ديني/خيري,Religious & Charity
+1136,رياضي,Sports
+1136,سكني,Residential
+1136,صحي,Healthcare
+1137,حكومي,Government
+1137,صحي,Healthcare
+1138,سكني,Residential
+1139,تجاري,Commercial
+1139,صحي,Healthcare
+1140,ترفيهي/سياحي,Entertainment & Tourism
+1141,حكومي,Government
+1142,صحي,Healthcare
+1143,حكومي,Government
+1143,رياضي,Sports
+1144,ترفيهي/سياحي,Entertainment & Tourism
+1144,سكني,Residential
+1145,تعليمي,Education
+1145,سكني,Residential
+1145,صحي,Healthcare
+1146,تجاري,Commercial
+1146,ترفيهي/سياحي,Entertainment & Tourism
+1147,ترفيهي/سياحي,Entertainment & Tourism
+1148,ترفيهي/سياحي,Entertainment & Tourism
+1148,تعليمي,Education
+1148,سكني,Residential
+1148,صحي,Healthcare
+1149,ترفيهي/سياحي,Entertainment & Tourism
+1149,تعليمي,Education
+1149,حكومي,Government
+1149,ديني/خيري,Religious & Charity
+1149,سكني,Residential
+1149,صحي,Healthcare
+1150,حكومي,Government
+1150,صحي,Healthcare
+1151,ترفيهي/سياحي,Entertainment & Tourism
+1151,تعليمي,Education
+1151,حكومي,Government
+1151,ديني/خيري,Religious & Charity
+1151,رياضي,Sports
+1151,سكني,Residential
+1151,صحي,Healthcare
+1151,صناعي,Industrial
+1151,علمي,Scientific
+1152,حكومي,Government
+1152,رياضي,Sports
+1153,صناعي,Industrial
+1153,علمي,Scientific
+1154,حكومي,Government
+1154,صحي,Healthcare
+1155,تجاري,Commercial
+1155,سكني,Residential
+1156,حكومي,Government
+1156,صناعي,Industrial
+1157,سكني,Residential
+1158,تعليمي,Education
+1158,سكني,Residential
+1158,صناعي,Industrial
+1159,صحي,Healthcare
+1160,تجاري,Commercial
+1160,ترفيهي/سياحي,Entertainment & Tourism
+1160,سكني,Residential
+1160,صحي,Healthcare
+1161,حكومي,Government
+1161,صناعي,Industrial
+1162,تجاري,Commercial
+1163,تجاري,Commercial
+1164,صناعي,Industrial
+1165,ترفيهي/سياحي,Entertainment & Tourism
+1166,حكومي,Government
+1166,سكني,Residential
+1167,ترفيهي/سياحي,Entertainment & Tourism
+1168,تجاري,Commercial
+1168,سكني,Residential
+1169,حكومي,Government
+1169,علمي,Scientific
+1170,تجاري,Commercial
+1171,تجاري,Commercial
+1172,ترفيهي/سياحي,Entertainment & Tourism
+1172,حكومي,Government
+1173,تعليمي,Education
+1173,حكومي,Government
+1173,صحي,Healthcare
+1173,علمي,Scientific
+1174,تجاري,Commercial
+1174,ترفيهي/سياحي,Entertainment & Tourism
+1174,علمي,Scientific
+1175,تعليمي,Education
+1175,حكومي,Government
+1176,تجاري,Commercial
+1177,حكومي,Government
+1178,ترفيهي/سياحي,Entertainment & Tourism
+1179,تعليمي,Education
+1179,علمي,Scientific
+1180,تجاري,Commercial
+1181,حكومي,Government
+1182,صناعي,Industrial
+1183,تجاري,Commercial
+1184,ترفيهي/سياحي,Entertainment & Tourism
+1184,رياضي,Sports
+1185,تجاري,Commercial
+1186,ترفيهي/سياحي,Entertainment & Tourism
+1186,تعليمي,Education
+1186,حكومي,Government
+1187,تجاري,Commercial
+1187,ترفيهي/سياحي,Entertainment & Tourism
+1188,صناعي,Industrial
+1189,تجاري,Commercial
+1189,سكني,Residential
+1190,تجاري,Commercial
+1191,صحي,Healthcare
+1192,ترفيهي/سياحي,Entertainment & Tourism
+1192,ديني/خيري,Religious & Charity
+1192,سكني,Residential
+1193,تجاري,Commercial
+1194,ترفيهي/سياحي,Entertainment & Tourism
+1195,تجاري,Commercial
+1195,سكني,Residential
+1196,تجاري,Commercial
+1197,صحي,Healthcare
+1198,ترفيهي/سياحي,Entertainment & Tourism
+1198,حكومي,Government
+1199,حكومي,Government
+1199,علمي,Scientific
+1200,تعليمي,Education
+1200,حكومي,Government
+1201,ترفيهي/سياحي,Entertainment & Tourism
+1201,حكومي,Government
+1202,تجاري,Commercial
+1203,تجاري,Commercial
+1203,ترفيهي/سياحي,Entertainment & Tourism
+1204,تعليمي,Education
+1205,حكومي,Government
+1206,حكومي,Government
+1207,حكومي,Government
+1207,علمي,Scientific
+1208,ترفيهي/سياحي,Entertainment & Tourism
+1208,حكومي,Government
+1209,ترفيهي/سياحي,Entertainment & Tourism
+1209,حكومي,Government
+1209,علمي,Scientific
+1210,حكومي,Government
+1211,ترفيهي/سياحي,Entertainment & Tourism
+1212,ترفيهي/سياحي,Entertainment & Tourism
+1212,حكومي,Government
+1213,حكومي,Government
+1213,صحي,Healthcare
+1214,تجاري,Commercial
+1215,تجاري,Commercial
+1215,سكني,Residential
+1216,تجاري,Commercial
+1217,تجاري,Commercial
+1218,تجاري,Commercial
+1219,تعليمي,Education
+1220,تجاري,Commercial
+1221,تجاري,Commercial
+1222,حكومي,Government
+1223,صحي,Healthcare
+1224,علمي,Scientific
+1225,تجاري,Commercial
+1225,صناعي,Industrial
+1226,حكومي,Government
+1226,صحي,Healthcare
+1227,تعليمي,Education
+1227,ديني/خيري,Religious & Charity
+1227,رياضي,Sports
+1228,تجاري,Commercial
+1229,صحي,Healthcare
+1230,ديني/خيري,Religious & Charity
+1230,علمي,Scientific
+1231,تجاري,Commercial
+1231,صحي,Healthcare
+1232,صحي,Healthcare
+1233,تجاري,Commercial
+1234,تجاري,Commercial
+1235,ترفيهي/سياحي,Entertainment & Tourism
+1235,تعليمي,Education
+1235,حكومي,Government
+1235,ديني/خيري,Religious & Charity
+1235,صناعي,Industrial
+1236,تعليمي,Education
+1236,حكومي,Government
+1237,تعليمي,Education
+1237,ديني/خيري,Religious & Charity
+1238,ترفيهي/سياحي,Entertainment & Tourism
+1238,تعليمي,Education
+1238,حكومي,Government
+1238,سكني,Residential
+1239,ترفيهي/سياحي,Entertainment & Tourism
+1239,حكومي,Government
+1239,علمي,Scientific
+1240,تجاري,Commercial
+1241,تجاري,Commercial
+1241,ترفيهي/سياحي,Entertainment & Tourism
+1242,سكني,Residential
+1243,تجاري,Commercial
+1243,صحي,Healthcare
+1244,صحي,Healthcare
+1245,سكني,Residential
+1245,صحي,Healthcare
+1246,صحي,Healthcare
+1247,حكومي,Government
+1247,صحي,Healthcare
+1248,صحي,Healthcare
+1249,تجاري,Commercial
+1249,صحي,Healthcare
+1250,تجاري,Commercial
+1250,صحي,Healthcare
+1251,حكومي,Government
+1251,صحي,Healthcare
+1252,تجاري,Commercial
+1252,صحي,Healthcare
+1253,حكومي,Government
+1253,صحي,Healthcare
+1254,صحي,Healthcare
+1255,صحي,Healthcare
+1256,حكومي,Government
+1256,ديني/خيري,Religious & Charity
+1256,صحي,Healthcare
+1257,حكومي,Government
+1257,صحي,Healthcare
+1258,صحي,Healthcare
+1259,صحي,Healthcare
+1260,حكومي,Government
+1260,سكني,Residential
+1260,صحي,Healthcare
+1261,صحي,Healthcare
+1262,حكومي,Government
+1262,صحي,Healthcare
+1263,حكومي,Government
+1263,صحي,Healthcare
+1264,حكومي,Government
+1264,صحي,Healthcare
+1265,صحي,Healthcare
+1266,حكومي,Government
+1266,صحي,Healthcare
+1267,صحي,Healthcare
+1268,حكومي,Government
+1268,صحي,Healthcare
+1268,علمي,Scientific
+1269,تجاري,Commercial
+1269,صحي,Healthcare
+1270,صحي,Healthcare
+1271,صحي,Healthcare
+1272,حكومي,Government
+1272,ديني/خيري,Religious & Charity
+1272,سكني,Residential
+1272,صحي,Healthcare
+1273,حكومي,Government
+1273,صحي,Healthcare
+1274,صحي,Healthcare
+1275,حكومي,Government
+1275,صحي,Healthcare
+1276,حكومي,Government
+1276,صحي,Healthcare
+1277,صحي,Healthcare
+1278,تعليمي,Education
+1278,حكومي,Government
+1278,صحي,Healthcare
+1279,تعليمي,Education
+1279,حكومي,Government
+1279,صحي,Healthcare
+1280,تعليمي,Education
+1280,حكومي,Government
+1280,صحي,Healthcare
+1281,تعليمي,Education
+1281,حكومي,Government
+1281,صحي,Healthcare
+1282,حكومي,Government
+1282,صحي,Healthcare
+1283,صحي,Healthcare
+1284,صحي,Healthcare
+1285,صحي,Healthcare
+1286,صحي,Healthcare
+1287,صحي,Healthcare
+1288,تجاري,Commercial
+1288,صحي,Healthcare
+1289,تجاري,Commercial
+1289,صحي,Healthcare
+1290,صحي,Healthcare
+1291,صحي,Healthcare
+1292,سكني,Residential
+1292,صحي,Healthcare
+1293,صحي,Healthcare
+1294,صحي,Healthcare
+1295,تعليمي,Education
+1295,صحي,Healthcare
+1296,صحي,Healthcare
+1297,تجاري,Commercial
+1297,صحي,Healthcare
+1298,حكومي,Government
+1298,صحي,Healthcare
+1299,حكومي,Government
+1299,صحي,Healthcare
+1300,تجاري,Commercial
+1300,صحي,Healthcare
+1301,صحي,Healthcare
+1302,صحي,Healthcare
+1303,صناعي,Industrial
+1304,صناعي,Industrial
+1305,صناعي,Industrial
+1306,ديني/خيري,Religious & Charity
+1307,ديني/خيري,Religious & Charity
+1308,ديني/خيري,Religious & Charity
+1309,ديني/خيري,Religious & Charity
+1310,ديني/خيري,Religious & Charity
+1311,ديني/خيري,Religious & Charity
+1312,ديني/خيري,Religious & Charity
+1313,ديني/خيري,Religious & Charity
+1313,سكني,Residential
+1314,سكني,Residential
+1315,تجاري,Commercial
+1315,سكني,Residential
+1316,تعليمي,Education
+1316,سكني,Residential
+1317,حكومي,Government
+1317,سكني,Residential
+1318,حكومي,Government
+1318,سكني,Residential
+1319,ترفيهي/سياحي,Entertainment & Tourism
+1319,حكومي,Government
+1320,ترفيهي/سياحي,Entertainment & Tourism
+1320,حكومي,Government
+1321,ترفيهي/سياحي,Entertainment & Tourism
+1321,حكومي,Government
+1321,ديني/خيري,Religious & Charity
+1322,تعليمي,Education
+1322,ديني/خيري,Religious & Charity
+1322,سكني,Residential
+1322,صحي,Healthcare
+1323,سكني,Residential
+1324,حكومي,Government
+1325,حكومي,Government
+1326,حكومي,Government
+1327,حكومي,Government
+1328,تعليمي,Education
+1328,حكومي,Government
+1329,حكومي,Government
+1330,ترفيهي/سياحي,Entertainment & Tourism
+1330,رياضي,Sports
+1330,سكني,Residential
+1331,ترفيهي/سياحي,Entertainment & Tourism
+1331,حكومي,Government
+1332,حكومي,Government
+1333,ترفيهي/سياحي,Entertainment & Tourism
+1333,حكومي,Government
+1334,حكومي,Government
+1335,حكومي,Government
+1336,حكومي,Government
+1337,علمي,Scientific
+1338,تجاري,Commercial
+1338,ترفيهي/سياحي,Entertainment & Tourism
+1339,صناعي,Industrial
+1340,صناعي,Industrial
+1341,حكومي,Government
+1341,صناعي,Industrial
+1342,صناعي,Industrial
+1343,صحي,Healthcare
+1343,صناعي,Industrial
+1344,صناعي,Industrial
+1345,صناعي,Industrial
+1346,صناعي,Industrial
+1347,صناعي,Industrial
+1348,تجاري,Commercial
+1348,صناعي,Industrial
+1349,صناعي,Industrial
+1350,صناعي,Industrial
+1351,صناعي,Industrial
+1352,صناعي,Industrial
+1353,صناعي,Industrial
+1354,صناعي,Industrial
+1355,صناعي,Industrial
+1356,صناعي,Industrial
+1357,صناعي,Industrial
+1358,صناعي,Industrial
+1359,صناعي,Industrial
+1360,صناعي,Industrial
+1361,صناعي,Industrial
+1362,صناعي,Industrial
+1363,صناعي,Industrial
+1364,صناعي,Industrial
+1365,صناعي,Industrial
+1366,صناعي,Industrial
+1367,صناعي,Industrial
+1368,صناعي,Industrial
+1369,صناعي,Industrial
+1370,صناعي,Industrial
+1371,صناعي,Industrial
+1372,حكومي,Government
+1373,حكومي,Government
+1374,حكومي,Government
+1375,حكومي,Government
+1376,حكومي,Government
+1377,تجاري,Commercial
+1378,تجاري,Commercial
+1379,تجاري,Commercial
+1380,تجاري,Commercial
+1381,سكني,Residential
+1382,ترفيهي/سياحي,Entertainment & Tourism
+1382,تعليمي,Education
+1383,حكومي,Government
+1384,علمي,Scientific
+1385,حكومي,Government
+1385,علمي,Scientific
+1386,حكومي,Government
+1387,حكومي,Government
+1388,تجاري,Commercial
+1389,حكومي,Government
+1389,سكني,Residential
+1390,حكومي,Government
+1391,حكومي,Government
+1392,علمي,Scientific
+1393,تجاري,Commercial
+1393,سكني,Residential
+1394,رياضي,Sports
+1395,تجاري,Commercial
+1396,حكومي,Government
+1397,حكومي,Government
+1398,حكومي,Government
+1399,حكومي,Government
+1400,تجاري,Commercial
+1400,سكني,Residential
+1401,تجاري,Commercial
+1402,تجاري,Commercial
+1403,تجاري,Commercial
+1404,تجاري,Commercial
+1405,تجاري,Commercial
+1406,تجاري,Commercial
+1407,تجاري,Commercial
+1408,تجاري,Commercial
+1409,تعليمي,Education
+1409,حكومي,Government
+1410,حكومي,Government
+1411,تجاري,Commercial
+1411,حكومي,Government
+1412,تجاري,Commercial
+1413,حكومي,Government
+1413,رياضي,Sports
+1414,رياضي,Sports
+1415,حكومي,Government
+1415,رياضي,Sports
+1416,حكومي,Government
+1416,ديني/خيري,Religious & Charity
+1417,حكومي,Government
+1418,حكومي,Government
+1419,تجاري,Commercial
+1419,حكومي,Government
+1420,حكومي,Government
+1420,علمي,Scientific
+1421,حكومي,Government
+1422,حكومي,Government
+1423,حكومي,Government
+1424,تجاري,Commercial
+1425,تجاري,Commercial
+1426,تجاري,Commercial
+1427,تجاري,Commercial
+1428,حكومي,Government
+1429,حكومي,Government
+1429,ديني/خيري,Religious & Charity
+1429,علمي,Scientific
+1430,تجاري,Commercial
+1431,تجاري,Commercial
+1432,تجاري,Commercial
+1432,حكومي,Government
+1432,سكني,Residential
+1433,سكني,Residential
+1434,سكني,Residential
+1435,سكني,Residential
+1436,سكني,Residential
+1437,سكني,Residential
+1438,ترفيهي/سياحي,Entertainment & Tourism
+1438,سكني,Residential
+1439,ترفيهي/سياحي,Entertainment & Tourism
+1439,سكني,Residential
+1440,تجاري,Commercial
+1440,سكني,Residential
+1441,ترفيهي/سياحي,Entertainment & Tourism
+1442,ترفيهي/سياحي,Entertainment & Tourism
+1443,ترفيهي/سياحي,Entertainment & Tourism
+1444,تجاري,Commercial
+1444,سكني,Residential
+1445,ترفيهي/سياحي,Entertainment & Tourism
+1446,تجاري,Commercial
+1447,سكني,Residential
+1448,ترفيهي/سياحي,Entertainment & Tourism
+1449,تجاري,Commercial
+1449,سكني,Residential
+1450,ترفيهي/سياحي,Entertainment & Tourism
+1451,تجاري,Commercial
+1451,ترفيهي/سياحي,Entertainment & Tourism
+1452,ترفيهي/سياحي,Entertainment & Tourism
+1452,حكومي,Government
+1453,ترفيهي/سياحي,Entertainment & Tourism
+1454,ترفيهي/سياحي,Entertainment & Tourism
+1455,ترفيهي/سياحي,Entertainment & Tourism
+1456,ترفيهي/سياحي,Entertainment & Tourism
+1456,حكومي,Government
+1457,ترفيهي/سياحي,Entertainment & Tourism
+1458,ترفيهي/سياحي,Entertainment & Tourism
+1458,حكومي,Government
+1459,ترفيهي/سياحي,Entertainment & Tourism
+1460,ترفيهي/سياحي,Entertainment & Tourism
+1461,تجاري,Commercial
+1462,ترفيهي/سياحي,Entertainment & Tourism
+1462,حكومي,Government
+1463,حكومي,Government
+1463,صناعي,Industrial
+1464,حكومي,Government
+1465,حكومي,Government
+1466,علمي,Scientific
+1467,تجاري,Commercial
+1468,تجاري,Commercial
+1468,ترفيهي/سياحي,Entertainment & Tourism
+1469,ترفيهي/سياحي,Entertainment & Tourism
+1470,ترفيهي/سياحي,Entertainment & Tourism
+1471,تجاري,Commercial
+1471,ترفيهي/سياحي,Entertainment & Tourism
+1472,ترفيهي/سياحي,Entertainment & Tourism
+1473,ترفيهي/سياحي,Entertainment & Tourism
+1474,ترفيهي/سياحي,Entertainment & Tourism
+1475,تجاري,Commercial
+1476,تجاري,Commercial
+1477,تجاري,Commercial
+1477,تعليمي,Education
+1477,سكني,Residential
+1478,ترفيهي/سياحي,Entertainment & Tourism
+1478,سكني,Residential
+1479,ترفيهي/سياحي,Entertainment & Tourism
+1480,حكومي,Government
+1481,سكني,Residential
+1482,تجاري,Commercial
+1483,تجاري,Commercial
+1484,تجاري,Commercial
+1484,حكومي,Government
+1485,تجاري,Commercial
+1486,صناعي,Industrial
+1487,ترفيهي/سياحي,Entertainment & Tourism
+1487,ديني/خيري,Religious & Charity
+1487,رياضي,Sports
+1488,رياضي,Sports
+1489,رياضي,Sports
+1490,سكني,Residential
+1491,ترفيهي/سياحي,Entertainment & Tourism
+1492,سكني,Residential
+1493,سكني,Residential
+1494,تجاري,Commercial
+1495,صناعي,Industrial
+1496,حكومي,Government
+1497,حكومي,Government
+1498,حكومي,Government
+1499,حكومي,Government
+1500,صناعي,Industrial
+1501,حكومي,Government
+1502,تجاري,Commercial
+1503,تجاري,Commercial
+1504,ترفيهي/سياحي,Entertainment & Tourism
+1504,سكني,Residential
+1505,تجاري,Commercial
+1506,تجاري,Commercial
+1506,ترفيهي/سياحي,Entertainment & Tourism
+1507,ترفيهي/سياحي,Entertainment & Tourism
+1507,سكني,Residential
+1508,ترفيهي/سياحي,Entertainment & Tourism
+1508,حكومي,Government
+1509,حكومي,Government
+1509,صناعي,Industrial
+1509,علمي,Scientific
+1510,ترفيهي/سياحي,Entertainment & Tourism
+1511,تجاري,Commercial
+1512,تجاري,Commercial
+1512,ترفيهي/سياحي,Entertainment & Tourism
+1512,سكني,Residential
+1513,ترفيهي/سياحي,Entertainment & Tourism
+1513,تعليمي,Education
+1513,حكومي,Government
+1513,علمي,Scientific
+1514,حكومي,Government
+1514,ديني/خيري,Religious & Charity
+1515,صناعي,Industrial
+1516,صناعي,Industrial
+1517,تعليمي,Education
+1517,علمي,Scientific
+1518,حكومي,Government
+1519,حكومي,Government
+1519,علمي,Scientific
+1520,صناعي,Industrial
+1521,ديني/خيري,Religious & Charity
+1522,تجاري,Commercial
+1522,ديني/خيري,Religious & Charity
+1523,ديني/خيري,Religious & Charity
+1523,صحي,Healthcare
+1524,ترفيهي/سياحي,Entertainment & Tourism
+1525,صناعي,Industrial
+1526,تجاري,Commercial
+1527,صناعي,Industrial
+1528,صناعي,Industrial
+1529,تجاري,Commercial
+1529,ترفيهي/سياحي,Entertainment & Tourism
+1529,سكني,Residential
+1530,حكومي,Government

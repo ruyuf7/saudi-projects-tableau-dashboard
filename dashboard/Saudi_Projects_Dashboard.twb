@@ -1,0 +1,2401 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0818.1050                               -->
+<workbook locale='en_US' original-version='18.1' source-build='2025.2.2 (20252.25.0818.1050)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Saudi Projects (clean)' inline='true' name='federated.saudiprojectsclean' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='projects_clean' name='textscan.saudiprojectsclean'>
+            <connection class='textscan' directory='.' filename='projects_clean.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.saudiprojectsclean' name='projects_clean.csv' table='[projects_clean#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='project_id' ordinal='0' />
+            <column datatype='string' name='name_project' ordinal='1' />
+            <column datatype='string' name='type_project' ordinal='2' />
+            <column datatype='real' name='project_budget_million' ordinal='3' />
+            <column datatype='date' name='startday_project' ordinal='4' />
+            <column datatype='date' name='enddate_project' ordinal='5' />
+            <column datatype='real' name='year_start' ordinal='6' />
+            <column datatype='real' name='year_end' ordinal='7' />
+            <column datatype='real' name='project_area_sqm' ordinal='8' />
+            <column datatype='string' name='region' ordinal='9' />
+            <column datatype='string' name='city' ordinal='10' />
+            <column datatype='string' name='status_project' ordinal='11' />
+            <column datatype='string' name='sectors' ordinal='12' />
+            <column datatype='integer' name='n_sectors' ordinal='13' />
+            <column datatype='string' name='status_en' ordinal='14' />
+            <column datatype='string' name='region_en' ordinal='15' />
+            <column datatype='string' name='sectors_en' ordinal='16' />
+            <column datatype='integer' name='has_budget' ordinal='17' />
+            <column datatype='real' name='duration_days' ordinal='18' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>project_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[project_id]</local-name>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias>project_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>name_project</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[name_project]</local-name>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias>name_project</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>type_project</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[type_project]</local-name>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias>type_project</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>project_budget_million</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[project_budget_million]</local-name>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias>project_budget_million</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>startday_project</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[startday_project]</local-name>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias>startday_project</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>enddate_project</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[enddate_project]</local-name>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias>enddate_project</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year_start</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[year_start]</local-name>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias>year_start</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year_end</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[year_end]</local-name>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias>year_end</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>project_area_sqm</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[project_area_sqm]</local-name>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias>project_area_sqm</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[region]</local-name>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias>region</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>city</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[city]</local-name>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias>city</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>status_project</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[status_project]</local-name>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias>status_project</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sectors</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sectors]</local-name>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias>sectors</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>n_sectors</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[n_sectors]</local-name>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias>n_sectors</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>status_en</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[status_en]</local-name>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias>status_en</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>region_en</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[region_en]</local-name>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias>region_en</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sectors_en</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sectors_en]</local-name>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias>sectors_en</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>has_budget</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[has_budget]</local-name>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias>has_budget</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>duration_days</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[duration_days]</local-name>
+            <parent-name>[projects_clean.csv]</parent-name>
+            <remote-alias>duration_days</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Under Construction %' datatype='real' default-format='p0%' name='[Calculation_9100000000000000001]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(IIF([status_en]=&apos;Under construction&apos;,1,0)) / COUNT([project_id])' />
+      </column>
+      <column caption='At Risk %' datatype='real' default-format='p0%' name='[Calculation_9100000000000000002]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(IIF([status_en]=&apos;Delayed&apos; OR [status_en]=&apos;Stalled&apos; OR [status_en]=&apos;Cancelled&apos;,1,0)) / COUNT([project_id])' />
+      </column>
+      <column caption='Status Group' datatype='string' name='[Calculation_9100000000000000003]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IIF([status_en]=&apos;Delayed&apos; OR [status_en]=&apos;Stalled&apos; OR [status_en]=&apos;Cancelled&apos;,&apos;At risk&apos;,&apos;All other statuses&apos;)' />
+      </column>
+      <column caption='Start Year' datatype='integer' name='[Calculation_9100000000000000004]' role='dimension' type='ordinal'>
+        <calculation class='tableau' formula='IF [year_start] &gt;= 2005 THEN INT([year_start]) END' />
+      </column>
+      <column caption='Projects' datatype='integer' default-format='n#,##0' name='[Calculation_9100000000000000005]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNT([project_id])' />
+      </column>
+      <column caption='Share of Projects' datatype='real' default-format='p0.0%' name='[Calculation_9100000000000000006]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNT([project_id]) / TOTAL(COUNT([project_id]))'>
+          <table-calc ordering-type='Rows' />
+        </calculation>
+      </column>
+      <column caption='Project' datatype='string' name='[name_project]' role='dimension' type='nominal' />
+      <column caption='Budget (M SAR)' datatype='real' default-format='n#,##0' name='[project_budget_million]' role='measure' type='quantitative' />
+      <column caption='Project ID' datatype='integer' name='[project_id]' role='measure' type='quantitative' />
+      <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[State].[Name]' type='nominal'>
+        <semantic-values semantic-role='[State].[Name]'>
+          <semantic-value key='&quot;الأحساء&quot;' value='&quot;Eastern Region&quot;' />
+          <semantic-value key='&quot;الجبيل&quot;' value='&quot;Eastern Region&quot;' />
+          <semantic-value key='&quot;القدية&quot;' value='&quot;Al-Riyadh&quot;' />
+          <semantic-value key='&quot;القطيف&quot;' value='&quot;Eastern Region&quot;' />
+          <semantic-value key='&quot;المنطقة الشرقية&quot;' value='&quot;Eastern Region&quot;' />
+          <semantic-value key='&quot;جدة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+          <semantic-value key='&quot;فيفاء&quot;' value='&quot;Jazan&quot;' />
+          <semantic-value key='&quot;منطقة الباحة&quot;' value='&quot;Al-Baha&quot;' />
+          <semantic-value key='&quot;منطقة الجوف&quot;' value='&quot;Al-Jouf&quot;' />
+          <semantic-value key='&quot;منطقة الحدود الشمالية&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+          <semantic-value key='&quot;منطقة الرياض&quot;' value='&quot;Al-Riyadh&quot;' />
+          <semantic-value key='&quot;منطقة القصيم&quot;' value='&quot;Al-Qaseem&quot;' />
+          <semantic-value key='&quot;منطقة المدينة المنورة&quot;' value='&quot;Al Madinah&quot;' />
+          <semantic-value key='&quot;منطقة تبوك&quot;' value='&quot;Tabouk&quot;' />
+          <semantic-value key='&quot;منطقة جازان&quot;' value='&quot;Jazan&quot;' />
+          <semantic-value key='&quot;منطقة حائل&quot;' value='&quot;Hail&quot;' />
+          <semantic-value key='&quot;منطقة عسير&quot;' value='&quot;Aseer&quot;' />
+          <semantic-value key='&quot;منطقة مكة المكرمة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+          <semantic-value key='&quot;منطقة نجران&quot;' value='&quot;Najran&quot;' />
+          <semantic-value key='&quot;وادي الدواسر&quot;' value='&quot;Al-Riyadh&quot;' />
+          <semantic-value key='&quot;وعد الشمال&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+          <semantic-value key='&quot;ينبع&quot;' value='&quot;Al Madinah&quot;' />
+        </semantic-values>
+      </column>
+      <column caption='Region (EN)' datatype='string' name='[region_en]' role='dimension' type='nominal' />
+      <column caption='Status' datatype='string' name='[status_en]' role='dimension' type='nominal' />
+      <group caption='Action (Region)' hidden='true' name='[Action (Region)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[region]' />
+        </groupfilter>
+      </group>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Saudi Arabia&quot;' />
+      </semantic-values>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <actions>
+    <action caption='Filter by region' name='[Action1_REGIONFILTER0000000000000000]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Saudi Development Projects' type='sheet' worksheet='Projects Map' />
+      <command command='tsc:tsl-filter'>
+        <param name='exclude' value='Projects Map' />
+        <param name='special-fields' value='all' />
+        <param name='target' value='Saudi Development Projects' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='At-Risk Share by Region'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#1f2328' fontsize='11'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Saudi Projects (clean)' name='federated.saudiprojectsclean' />
+          </datasources>
+          <datasource-dependencies datasource='federated.saudiprojectsclean'>
+            <column caption='At Risk %' datatype='real' default-format='p0%' name='[Calculation_9100000000000000002]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(IIF([status_en]=&apos;Delayed&apos; OR [status_en]=&apos;Stalled&apos; OR [status_en]=&apos;Cancelled&apos;,1,0)) / COUNT([project_id])' />
+            </column>
+            <column caption='Projects' datatype='integer' default-format='n#,##0' name='[Calculation_9100000000000000005]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([project_id])' />
+            </column>
+            <column-instance column='[region]' derivation='None' name='[none:region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[region_en]' derivation='None' name='[none:region_en:nk]' pivot='key' type='nominal' />
+            <column-instance column='[status_en]' derivation='None' name='[none:status_en:nk]' pivot='key' type='nominal' />
+            <column caption='Project ID' datatype='integer' name='[project_id]' role='measure' type='quantitative' />
+            <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[State].[Name]' type='nominal'>
+              <semantic-values semantic-role='[State].[Name]'>
+                <semantic-value key='&quot;الأحساء&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;الجبيل&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;القدية&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;القطيف&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;المنطقة الشرقية&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;جدة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+                <semantic-value key='&quot;فيفاء&quot;' value='&quot;Jazan&quot;' />
+                <semantic-value key='&quot;منطقة الباحة&quot;' value='&quot;Al-Baha&quot;' />
+                <semantic-value key='&quot;منطقة الجوف&quot;' value='&quot;Al-Jouf&quot;' />
+                <semantic-value key='&quot;منطقة الحدود الشمالية&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+                <semantic-value key='&quot;منطقة الرياض&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;منطقة القصيم&quot;' value='&quot;Al-Qaseem&quot;' />
+                <semantic-value key='&quot;منطقة المدينة المنورة&quot;' value='&quot;Al Madinah&quot;' />
+                <semantic-value key='&quot;منطقة تبوك&quot;' value='&quot;Tabouk&quot;' />
+                <semantic-value key='&quot;منطقة جازان&quot;' value='&quot;Jazan&quot;' />
+                <semantic-value key='&quot;منطقة حائل&quot;' value='&quot;Hail&quot;' />
+                <semantic-value key='&quot;منطقة عسير&quot;' value='&quot;Aseer&quot;' />
+                <semantic-value key='&quot;منطقة مكة المكرمة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+                <semantic-value key='&quot;منطقة نجران&quot;' value='&quot;Najran&quot;' />
+                <semantic-value key='&quot;وادي الدواسر&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;وعد الشمال&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+                <semantic-value key='&quot;ينبع&quot;' value='&quot;Al Madinah&quot;' />
+              </semantic-values>
+            </column>
+            <column caption='Region (EN)' datatype='string' name='[region_en]' role='dimension' type='nominal' />
+            <column caption='Status' datatype='string' name='[status_en]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_9100000000000000002]' derivation='User' name='[usr:Calculation_9100000000000000002:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_9100000000000000005]' derivation='User' name='[usr:Calculation_9100000000000000005:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[Action (Region)]'>
+            <groupfilter function='level-members' level='[region]' user:ui-action-filter='[Action1_REGIONFILTER0000000000000000]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:region:nk]'>
+            <groupfilter function='except' user:ui-domain='database' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:region:nk]' />
+              <groupfilter function='member' level='[none:region:nk]' member='%null%' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:region_en:nk]' filter-group='3'>
+            <groupfilter function='level-members' level='[none:region_en:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:status_en:nk]' filter-group='4'>
+            <groupfilter function='level-members' level='[none:status_en:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.saudiprojectsclean].[none:region_en:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.saudiprojectsclean].[usr:Calculation_9100000000000000005:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.saudiprojectsclean].[Action (Region)]</column>
+            <column>[federated.saudiprojectsclean].[none:region_en:nk]</column>
+            <column>[federated.saudiprojectsclean].[none:status_en:nk]</column>
+            <column>[federated.saudiprojectsclean].[none:region:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#59636e'>Region: </run>
+                <run bold='true'><![CDATA[<[federated.saudiprojectsclean].[none:region_en:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#59636e'>Projects: </run>
+                <run bold='true'><![CDATA[<[federated.saudiprojectsclean].[usr:Calculation_9100000000000000005:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#59636e'>Delayed, stalled or cancelled: </run>
+                <run bold='true'><![CDATA[<[federated.saudiprojectsclean].[usr:Calculation_9100000000000000002:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#C2410C' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.saudiprojectsclean].[none:region_en:nk]</rows>
+        <cols>[federated.saudiprojectsclean].[usr:Calculation_9100000000000000002:qk]</cols>
+      </table>
+      <simple-id uuid='{B4A3B101-9B4F-45C9-B8F5-E173B7F3D44A}' />
+    </worksheet>
+    <worksheet name='KPI At Risk'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#1f2328' fontsize='11'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Saudi Projects (clean)' name='federated.saudiprojectsclean' />
+          </datasources>
+          <datasource-dependencies datasource='federated.saudiprojectsclean'>
+            <column caption='At Risk %' datatype='real' default-format='p0%' name='[Calculation_9100000000000000002]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(IIF([status_en]=&apos;Delayed&apos; OR [status_en]=&apos;Stalled&apos; OR [status_en]=&apos;Cancelled&apos;,1,0)) / COUNT([project_id])' />
+            </column>
+            <column-instance column='[region_en]' derivation='None' name='[none:region_en:nk]' pivot='key' type='nominal' />
+            <column-instance column='[status_en]' derivation='None' name='[none:status_en:nk]' pivot='key' type='nominal' />
+            <column caption='Project ID' datatype='integer' name='[project_id]' role='measure' type='quantitative' />
+            <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[State].[Name]' type='nominal'>
+              <semantic-values semantic-role='[State].[Name]'>
+                <semantic-value key='&quot;الأحساء&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;الجبيل&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;القدية&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;القطيف&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;المنطقة الشرقية&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;جدة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+                <semantic-value key='&quot;فيفاء&quot;' value='&quot;Jazan&quot;' />
+                <semantic-value key='&quot;منطقة الباحة&quot;' value='&quot;Al-Baha&quot;' />
+                <semantic-value key='&quot;منطقة الجوف&quot;' value='&quot;Al-Jouf&quot;' />
+                <semantic-value key='&quot;منطقة الحدود الشمالية&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+                <semantic-value key='&quot;منطقة الرياض&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;منطقة القصيم&quot;' value='&quot;Al-Qaseem&quot;' />
+                <semantic-value key='&quot;منطقة المدينة المنورة&quot;' value='&quot;Al Madinah&quot;' />
+                <semantic-value key='&quot;منطقة تبوك&quot;' value='&quot;Tabouk&quot;' />
+                <semantic-value key='&quot;منطقة جازان&quot;' value='&quot;Jazan&quot;' />
+                <semantic-value key='&quot;منطقة حائل&quot;' value='&quot;Hail&quot;' />
+                <semantic-value key='&quot;منطقة عسير&quot;' value='&quot;Aseer&quot;' />
+                <semantic-value key='&quot;منطقة مكة المكرمة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+                <semantic-value key='&quot;منطقة نجران&quot;' value='&quot;Najran&quot;' />
+                <semantic-value key='&quot;وادي الدواسر&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;وعد الشمال&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+                <semantic-value key='&quot;ينبع&quot;' value='&quot;Al Madinah&quot;' />
+              </semantic-values>
+            </column>
+            <column caption='Region (EN)' datatype='string' name='[region_en]' role='dimension' type='nominal' />
+            <column caption='Status' datatype='string' name='[status_en]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_9100000000000000002]' derivation='User' name='[usr:Calculation_9100000000000000002:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[Action (Region)]'>
+            <groupfilter function='level-members' level='[region]' user:ui-action-filter='[Action1_REGIONFILTER0000000000000000]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:region_en:nk]' filter-group='3'>
+            <groupfilter function='level-members' level='[none:region_en:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:status_en:nk]' filter-group='4'>
+            <groupfilter function='level-members' level='[none:status_en:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.saudiprojectsclean].[Action (Region)]</column>
+            <column>[federated.saudiprojectsclean].[none:region_en:nk]</column>
+            <column>[federated.saudiprojectsclean].[none:status_en:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.saudiprojectsclean].[usr:Calculation_9100000000000000002:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontcolor='#59636e' fontsize='10'>Delayed, stalled or cancelled</run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontcolor='#0550ae' fontsize='16'><![CDATA[<[federated.saudiprojectsclean].[usr:Calculation_9100000000000000002:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='text-align' value='center' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{86F9ACFE-B1B8-4AF6-9CC7-E49961B64BF2}' />
+    </worksheet>
+    <worksheet name='KPI Median Budget'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#1f2328' fontsize='11'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Saudi Projects (clean)' name='federated.saudiprojectsclean' />
+          </datasources>
+          <datasource-dependencies datasource='federated.saudiprojectsclean'>
+            <column-instance column='[project_budget_million]' derivation='Median' name='[med:project_budget_million:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[region_en]' derivation='None' name='[none:region_en:nk]' pivot='key' type='nominal' />
+            <column-instance column='[status_en]' derivation='None' name='[none:status_en:nk]' pivot='key' type='nominal' />
+            <column caption='Budget (M SAR)' datatype='real' default-format='n#,##0' name='[project_budget_million]' role='measure' type='quantitative' />
+            <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[State].[Name]' type='nominal'>
+              <semantic-values semantic-role='[State].[Name]'>
+                <semantic-value key='&quot;الأحساء&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;الجبيل&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;القدية&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;القطيف&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;المنطقة الشرقية&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;جدة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+                <semantic-value key='&quot;فيفاء&quot;' value='&quot;Jazan&quot;' />
+                <semantic-value key='&quot;منطقة الباحة&quot;' value='&quot;Al-Baha&quot;' />
+                <semantic-value key='&quot;منطقة الجوف&quot;' value='&quot;Al-Jouf&quot;' />
+                <semantic-value key='&quot;منطقة الحدود الشمالية&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+                <semantic-value key='&quot;منطقة الرياض&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;منطقة القصيم&quot;' value='&quot;Al-Qaseem&quot;' />
+                <semantic-value key='&quot;منطقة المدينة المنورة&quot;' value='&quot;Al Madinah&quot;' />
+                <semantic-value key='&quot;منطقة تبوك&quot;' value='&quot;Tabouk&quot;' />
+                <semantic-value key='&quot;منطقة جازان&quot;' value='&quot;Jazan&quot;' />
+                <semantic-value key='&quot;منطقة حائل&quot;' value='&quot;Hail&quot;' />
+                <semantic-value key='&quot;منطقة عسير&quot;' value='&quot;Aseer&quot;' />
+                <semantic-value key='&quot;منطقة مكة المكرمة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+                <semantic-value key='&quot;منطقة نجران&quot;' value='&quot;Najran&quot;' />
+                <semantic-value key='&quot;وادي الدواسر&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;وعد الشمال&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+                <semantic-value key='&quot;ينبع&quot;' value='&quot;Al Madinah&quot;' />
+              </semantic-values>
+            </column>
+            <column caption='Region (EN)' datatype='string' name='[region_en]' role='dimension' type='nominal' />
+            <column caption='Status' datatype='string' name='[status_en]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[Action (Region)]'>
+            <groupfilter function='level-members' level='[region]' user:ui-action-filter='[Action1_REGIONFILTER0000000000000000]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:region_en:nk]' filter-group='3'>
+            <groupfilter function='level-members' level='[none:region_en:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:status_en:nk]' filter-group='4'>
+            <groupfilter function='level-members' level='[none:status_en:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.saudiprojectsclean].[Action (Region)]</column>
+            <column>[federated.saudiprojectsclean].[none:region_en:nk]</column>
+            <column>[federated.saudiprojectsclean].[none:status_en:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.saudiprojectsclean].[med:project_budget_million:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontcolor='#59636e' fontsize='10'>Median budget</run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontcolor='#0550ae' fontsize='16'><![CDATA[<[federated.saudiprojectsclean].[med:project_budget_million:qk]>]]></run>
+                <run bold='true' fontcolor='#0550ae' fontsize='11'> M SAR</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='text-align' value='center' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{2B2A34AE-0BF7-4FED-935D-5A36DB03E010}' />
+    </worksheet>
+    <worksheet name='KPI Projects'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#1f2328' fontsize='11'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Saudi Projects (clean)' name='federated.saudiprojectsclean' />
+          </datasources>
+          <datasource-dependencies datasource='federated.saudiprojectsclean'>
+            <column caption='Projects' datatype='integer' default-format='n#,##0' name='[Calculation_9100000000000000005]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([project_id])' />
+            </column>
+            <column-instance column='[region_en]' derivation='None' name='[none:region_en:nk]' pivot='key' type='nominal' />
+            <column-instance column='[status_en]' derivation='None' name='[none:status_en:nk]' pivot='key' type='nominal' />
+            <column caption='Project ID' datatype='integer' name='[project_id]' role='measure' type='quantitative' />
+            <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[State].[Name]' type='nominal'>
+              <semantic-values semantic-role='[State].[Name]'>
+                <semantic-value key='&quot;الأحساء&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;الجبيل&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;القدية&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;القطيف&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;المنطقة الشرقية&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;جدة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+                <semantic-value key='&quot;فيفاء&quot;' value='&quot;Jazan&quot;' />
+                <semantic-value key='&quot;منطقة الباحة&quot;' value='&quot;Al-Baha&quot;' />
+                <semantic-value key='&quot;منطقة الجوف&quot;' value='&quot;Al-Jouf&quot;' />
+                <semantic-value key='&quot;منطقة الحدود الشمالية&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+                <semantic-value key='&quot;منطقة الرياض&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;منطقة القصيم&quot;' value='&quot;Al-Qaseem&quot;' />
+                <semantic-value key='&quot;منطقة المدينة المنورة&quot;' value='&quot;Al Madinah&quot;' />
+                <semantic-value key='&quot;منطقة تبوك&quot;' value='&quot;Tabouk&quot;' />
+                <semantic-value key='&quot;منطقة جازان&quot;' value='&quot;Jazan&quot;' />
+                <semantic-value key='&quot;منطقة حائل&quot;' value='&quot;Hail&quot;' />
+                <semantic-value key='&quot;منطقة عسير&quot;' value='&quot;Aseer&quot;' />
+                <semantic-value key='&quot;منطقة مكة المكرمة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+                <semantic-value key='&quot;منطقة نجران&quot;' value='&quot;Najran&quot;' />
+                <semantic-value key='&quot;وادي الدواسر&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;وعد الشمال&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+                <semantic-value key='&quot;ينبع&quot;' value='&quot;Al Madinah&quot;' />
+              </semantic-values>
+            </column>
+            <column caption='Region (EN)' datatype='string' name='[region_en]' role='dimension' type='nominal' />
+            <column caption='Status' datatype='string' name='[status_en]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_9100000000000000005]' derivation='User' name='[usr:Calculation_9100000000000000005:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[Action (Region)]'>
+            <groupfilter function='level-members' level='[region]' user:ui-action-filter='[Action1_REGIONFILTER0000000000000000]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:region_en:nk]' filter-group='3'>
+            <groupfilter function='level-members' level='[none:region_en:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:status_en:nk]' filter-group='4'>
+            <groupfilter function='level-members' level='[none:status_en:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.saudiprojectsclean].[Action (Region)]</column>
+            <column>[federated.saudiprojectsclean].[none:region_en:nk]</column>
+            <column>[federated.saudiprojectsclean].[none:status_en:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.saudiprojectsclean].[usr:Calculation_9100000000000000005:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontcolor='#59636e' fontsize='10'>Unique projects</run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontcolor='#0550ae' fontsize='16'><![CDATA[<[federated.saudiprojectsclean].[usr:Calculation_9100000000000000005:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='text-align' value='center' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{21DC3629-EAA1-4437-8A05-6F9A8F44187A}' />
+    </worksheet>
+    <worksheet name='KPI Under Construction'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#1f2328' fontsize='11'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Saudi Projects (clean)' name='federated.saudiprojectsclean' />
+          </datasources>
+          <datasource-dependencies datasource='federated.saudiprojectsclean'>
+            <column caption='Under Construction %' datatype='real' default-format='p0%' name='[Calculation_9100000000000000001]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(IIF([status_en]=&apos;Under construction&apos;,1,0)) / COUNT([project_id])' />
+            </column>
+            <column-instance column='[region_en]' derivation='None' name='[none:region_en:nk]' pivot='key' type='nominal' />
+            <column-instance column='[status_en]' derivation='None' name='[none:status_en:nk]' pivot='key' type='nominal' />
+            <column caption='Project ID' datatype='integer' name='[project_id]' role='measure' type='quantitative' />
+            <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[State].[Name]' type='nominal'>
+              <semantic-values semantic-role='[State].[Name]'>
+                <semantic-value key='&quot;الأحساء&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;الجبيل&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;القدية&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;القطيف&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;المنطقة الشرقية&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;جدة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+                <semantic-value key='&quot;فيفاء&quot;' value='&quot;Jazan&quot;' />
+                <semantic-value key='&quot;منطقة الباحة&quot;' value='&quot;Al-Baha&quot;' />
+                <semantic-value key='&quot;منطقة الجوف&quot;' value='&quot;Al-Jouf&quot;' />
+                <semantic-value key='&quot;منطقة الحدود الشمالية&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+                <semantic-value key='&quot;منطقة الرياض&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;منطقة القصيم&quot;' value='&quot;Al-Qaseem&quot;' />
+                <semantic-value key='&quot;منطقة المدينة المنورة&quot;' value='&quot;Al Madinah&quot;' />
+                <semantic-value key='&quot;منطقة تبوك&quot;' value='&quot;Tabouk&quot;' />
+                <semantic-value key='&quot;منطقة جازان&quot;' value='&quot;Jazan&quot;' />
+                <semantic-value key='&quot;منطقة حائل&quot;' value='&quot;Hail&quot;' />
+                <semantic-value key='&quot;منطقة عسير&quot;' value='&quot;Aseer&quot;' />
+                <semantic-value key='&quot;منطقة مكة المكرمة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+                <semantic-value key='&quot;منطقة نجران&quot;' value='&quot;Najran&quot;' />
+                <semantic-value key='&quot;وادي الدواسر&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;وعد الشمال&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+                <semantic-value key='&quot;ينبع&quot;' value='&quot;Al Madinah&quot;' />
+              </semantic-values>
+            </column>
+            <column caption='Region (EN)' datatype='string' name='[region_en]' role='dimension' type='nominal' />
+            <column caption='Status' datatype='string' name='[status_en]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_9100000000000000001]' derivation='User' name='[usr:Calculation_9100000000000000001:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[Action (Region)]'>
+            <groupfilter function='level-members' level='[region]' user:ui-action-filter='[Action1_REGIONFILTER0000000000000000]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:region_en:nk]' filter-group='3'>
+            <groupfilter function='level-members' level='[none:region_en:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:status_en:nk]' filter-group='4'>
+            <groupfilter function='level-members' level='[none:status_en:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.saudiprojectsclean].[Action (Region)]</column>
+            <column>[federated.saudiprojectsclean].[none:region_en:nk]</column>
+            <column>[federated.saudiprojectsclean].[none:status_en:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.saudiprojectsclean].[usr:Calculation_9100000000000000001:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontcolor='#59636e' fontsize='10'>Under construction</run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontcolor='#0550ae' fontsize='16'><![CDATA[<[federated.saudiprojectsclean].[usr:Calculation_9100000000000000001:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='text-align' value='center' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{E7613BE0-2B19-419D-B5EE-BAB5E78967B9}' />
+    </worksheet>
+    <worksheet name='Projects Map'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#1f2328' fontsize='11'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Saudi Projects (clean)' name='federated.saudiprojectsclean' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.saudiprojectsclean'>
+            <column caption='Projects' datatype='integer' default-format='n#,##0' name='[Calculation_9100000000000000005]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([project_id])' />
+            </column>
+            <column-instance column='[region]' derivation='None' name='[none:region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[region_en]' derivation='None' name='[none:region_en:nk]' pivot='key' type='nominal' />
+            <column-instance column='[status_en]' derivation='None' name='[none:status_en:nk]' pivot='key' type='nominal' />
+            <column caption='Project ID' datatype='integer' name='[project_id]' role='measure' type='quantitative' />
+            <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[State].[Name]' type='nominal'>
+              <semantic-values semantic-role='[State].[Name]'>
+                <semantic-value key='&quot;الأحساء&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;الجبيل&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;القدية&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;القطيف&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;المنطقة الشرقية&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;جدة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+                <semantic-value key='&quot;فيفاء&quot;' value='&quot;Jazan&quot;' />
+                <semantic-value key='&quot;منطقة الباحة&quot;' value='&quot;Al-Baha&quot;' />
+                <semantic-value key='&quot;منطقة الجوف&quot;' value='&quot;Al-Jouf&quot;' />
+                <semantic-value key='&quot;منطقة الحدود الشمالية&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+                <semantic-value key='&quot;منطقة الرياض&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;منطقة القصيم&quot;' value='&quot;Al-Qaseem&quot;' />
+                <semantic-value key='&quot;منطقة المدينة المنورة&quot;' value='&quot;Al Madinah&quot;' />
+                <semantic-value key='&quot;منطقة تبوك&quot;' value='&quot;Tabouk&quot;' />
+                <semantic-value key='&quot;منطقة جازان&quot;' value='&quot;Jazan&quot;' />
+                <semantic-value key='&quot;منطقة حائل&quot;' value='&quot;Hail&quot;' />
+                <semantic-value key='&quot;منطقة عسير&quot;' value='&quot;Aseer&quot;' />
+                <semantic-value key='&quot;منطقة مكة المكرمة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+                <semantic-value key='&quot;منطقة نجران&quot;' value='&quot;Najran&quot;' />
+                <semantic-value key='&quot;وادي الدواسر&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;وعد الشمال&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+                <semantic-value key='&quot;ينبع&quot;' value='&quot;Al Madinah&quot;' />
+              </semantic-values>
+            </column>
+            <column caption='Region (EN)' datatype='string' name='[region_en]' role='dimension' type='nominal' />
+            <column caption='Status' datatype='string' name='[status_en]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_9100000000000000005]' derivation='User' name='[usr:Calculation_9100000000000000005:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:region:nk]'>
+            <groupfilter function='except' user:ui-domain='database' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:region:nk]' />
+              <groupfilter function='member' level='[none:region:nk]' member='%null%' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:region_en:nk]' filter-group='3'>
+            <groupfilter function='level-members' level='[none:region_en:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:status_en:nk]' filter-group='4'>
+            <groupfilter function='level-members' level='[none:status_en:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.saudiprojectsclean].[none:region_en:nk]</column>
+            <column>[federated.saudiprojectsclean].[none:status_en:nk]</column>
+            <column>[federated.saudiprojectsclean].[none:region:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.saudiprojectsclean].[Longitude (generated)]' field-type='quantitative' max='9449435.1649267115' min='585178.00134196086' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.saudiprojectsclean].[Latitude (generated)]' field-type='quantitative' max='3939894.6280136998' min='1862481.2368485667' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Multipolygon' />
+            <encodings>
+              <color column='[federated.saudiprojectsclean].[usr:Calculation_9100000000000000005:qk]' />
+              <lod column='[federated.saudiprojectsclean].[none:region:nk]' />
+              <geometry column='[federated.saudiprojectsclean].[Geometry (generated)]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#59636e'>Region: </run>
+                <run bold='true'><![CDATA[<[federated.saudiprojectsclean].[none:region_en:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#59636e'>Projects: </run>
+                <run bold='true'><![CDATA[<[federated.saudiprojectsclean].[usr:Calculation_9100000000000000005:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#59636e'>Share of all projects: </run>
+                <run bold='true'><![CDATA[<[federated.saudiprojectsclean].[usr:Calculation_9100000000000000006:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+          </pane>
+        </panes>
+        <rows>[federated.saudiprojectsclean].[Latitude (generated)]</rows>
+        <cols>[federated.saudiprojectsclean].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{61AA6500-70DB-4557-9484-4CE2236914BD}' />
+    </worksheet>
+    <worksheet name='Projects by Region'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#1f2328' fontsize='11'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Saudi Projects (clean)' name='federated.saudiprojectsclean' />
+          </datasources>
+          <datasource-dependencies datasource='federated.saudiprojectsclean'>
+            <column caption='Projects' datatype='integer' default-format='n#,##0' name='[Calculation_9100000000000000005]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([project_id])' />
+            </column>
+            <column-instance column='[region]' derivation='None' name='[none:region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[region_en]' derivation='None' name='[none:region_en:nk]' pivot='key' type='nominal' />
+            <column-instance column='[status_en]' derivation='None' name='[none:status_en:nk]' pivot='key' type='nominal' />
+            <column caption='Project ID' datatype='integer' name='[project_id]' role='measure' type='quantitative' />
+            <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[State].[Name]' type='nominal'>
+              <semantic-values semantic-role='[State].[Name]'>
+                <semantic-value key='&quot;الأحساء&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;الجبيل&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;القدية&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;القطيف&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;المنطقة الشرقية&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;جدة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+                <semantic-value key='&quot;فيفاء&quot;' value='&quot;Jazan&quot;' />
+                <semantic-value key='&quot;منطقة الباحة&quot;' value='&quot;Al-Baha&quot;' />
+                <semantic-value key='&quot;منطقة الجوف&quot;' value='&quot;Al-Jouf&quot;' />
+                <semantic-value key='&quot;منطقة الحدود الشمالية&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+                <semantic-value key='&quot;منطقة الرياض&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;منطقة القصيم&quot;' value='&quot;Al-Qaseem&quot;' />
+                <semantic-value key='&quot;منطقة المدينة المنورة&quot;' value='&quot;Al Madinah&quot;' />
+                <semantic-value key='&quot;منطقة تبوك&quot;' value='&quot;Tabouk&quot;' />
+                <semantic-value key='&quot;منطقة جازان&quot;' value='&quot;Jazan&quot;' />
+                <semantic-value key='&quot;منطقة حائل&quot;' value='&quot;Hail&quot;' />
+                <semantic-value key='&quot;منطقة عسير&quot;' value='&quot;Aseer&quot;' />
+                <semantic-value key='&quot;منطقة مكة المكرمة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+                <semantic-value key='&quot;منطقة نجران&quot;' value='&quot;Najran&quot;' />
+                <semantic-value key='&quot;وادي الدواسر&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;وعد الشمال&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+                <semantic-value key='&quot;ينبع&quot;' value='&quot;Al Madinah&quot;' />
+              </semantic-values>
+            </column>
+            <column caption='Region (EN)' datatype='string' name='[region_en]' role='dimension' type='nominal' />
+            <column caption='Status' datatype='string' name='[status_en]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_9100000000000000005]' derivation='User' name='[usr:Calculation_9100000000000000005:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[Action (Region)]'>
+            <groupfilter function='level-members' level='[region]' user:ui-action-filter='[Action1_REGIONFILTER0000000000000000]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:region:nk]'>
+            <groupfilter function='except' user:ui-domain='database' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:region:nk]' />
+              <groupfilter function='member' level='[none:region:nk]' member='%null%' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:region_en:nk]' filter-group='3'>
+            <groupfilter function='level-members' level='[none:region_en:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:status_en:nk]' filter-group='4'>
+            <groupfilter function='level-members' level='[none:status_en:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.saudiprojectsclean].[none:region_en:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.saudiprojectsclean].[usr:Calculation_9100000000000000005:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.saudiprojectsclean].[Action (Region)]</column>
+            <column>[federated.saudiprojectsclean].[none:region_en:nk]</column>
+            <column>[federated.saudiprojectsclean].[none:status_en:nk]</column>
+            <column>[federated.saudiprojectsclean].[none:region:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#59636e'>Region: </run>
+                <run bold='true'><![CDATA[<[federated.saudiprojectsclean].[none:region_en:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#59636e'>Projects: </run>
+                <run bold='true'><![CDATA[<[federated.saudiprojectsclean].[usr:Calculation_9100000000000000005:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#0550AE' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.saudiprojectsclean].[none:region_en:nk]</rows>
+        <cols>[federated.saudiprojectsclean].[usr:Calculation_9100000000000000005:qk]</cols>
+      </table>
+      <simple-id uuid='{19E04333-4127-438E-AABF-482846509BFF}' />
+    </worksheet>
+    <worksheet name='Projects by Start Year'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#1f2328' fontsize='11'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Saudi Projects (clean)' name='federated.saudiprojectsclean' />
+          </datasources>
+          <datasource-dependencies datasource='federated.saudiprojectsclean'>
+            <column caption='Start Year' datatype='integer' name='[Calculation_9100000000000000004]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='IF [year_start] &gt;= 2005 THEN INT([year_start]) END' />
+            </column>
+            <column caption='Projects' datatype='integer' default-format='n#,##0' name='[Calculation_9100000000000000005]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([project_id])' />
+            </column>
+            <column-instance column='[Calculation_9100000000000000004]' derivation='None' name='[none:Calculation_9100000000000000004:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[region_en]' derivation='None' name='[none:region_en:nk]' pivot='key' type='nominal' />
+            <column-instance column='[status_en]' derivation='None' name='[none:status_en:nk]' pivot='key' type='nominal' />
+            <column caption='Project ID' datatype='integer' name='[project_id]' role='measure' type='quantitative' />
+            <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[State].[Name]' type='nominal'>
+              <semantic-values semantic-role='[State].[Name]'>
+                <semantic-value key='&quot;الأحساء&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;الجبيل&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;القدية&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;القطيف&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;المنطقة الشرقية&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;جدة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+                <semantic-value key='&quot;فيفاء&quot;' value='&quot;Jazan&quot;' />
+                <semantic-value key='&quot;منطقة الباحة&quot;' value='&quot;Al-Baha&quot;' />
+                <semantic-value key='&quot;منطقة الجوف&quot;' value='&quot;Al-Jouf&quot;' />
+                <semantic-value key='&quot;منطقة الحدود الشمالية&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+                <semantic-value key='&quot;منطقة الرياض&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;منطقة القصيم&quot;' value='&quot;Al-Qaseem&quot;' />
+                <semantic-value key='&quot;منطقة المدينة المنورة&quot;' value='&quot;Al Madinah&quot;' />
+                <semantic-value key='&quot;منطقة تبوك&quot;' value='&quot;Tabouk&quot;' />
+                <semantic-value key='&quot;منطقة جازان&quot;' value='&quot;Jazan&quot;' />
+                <semantic-value key='&quot;منطقة حائل&quot;' value='&quot;Hail&quot;' />
+                <semantic-value key='&quot;منطقة عسير&quot;' value='&quot;Aseer&quot;' />
+                <semantic-value key='&quot;منطقة مكة المكرمة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+                <semantic-value key='&quot;منطقة نجران&quot;' value='&quot;Najran&quot;' />
+                <semantic-value key='&quot;وادي الدواسر&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;وعد الشمال&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+                <semantic-value key='&quot;ينبع&quot;' value='&quot;Al Madinah&quot;' />
+              </semantic-values>
+            </column>
+            <column caption='Region (EN)' datatype='string' name='[region_en]' role='dimension' type='nominal' />
+            <column caption='Status' datatype='string' name='[status_en]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_9100000000000000005]' derivation='User' name='[usr:Calculation_9100000000000000005:qk]' pivot='key' type='quantitative' />
+            <column datatype='real' name='[year_start]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[Action (Region)]'>
+            <groupfilter function='level-members' level='[region]' user:ui-action-filter='[Action1_REGIONFILTER0000000000000000]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:Calculation_9100000000000000004:ok]'>
+            <groupfilter function='except' user:ui-domain='database' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:Calculation_9100000000000000004:ok]' />
+              <groupfilter function='member' level='[none:Calculation_9100000000000000004:ok]' member='%null%' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:region_en:nk]' filter-group='3'>
+            <groupfilter function='level-members' level='[none:region_en:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:status_en:nk]' filter-group='4'>
+            <groupfilter function='level-members' level='[none:status_en:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.saudiprojectsclean].[Action (Region)]</column>
+            <column>[federated.saudiprojectsclean].[none:region_en:nk]</column>
+            <column>[federated.saudiprojectsclean].[none:status_en:nk]</column>
+            <column>[federated.saudiprojectsclean].[none:Calculation_9100000000000000004:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#59636e'>Start year: </run>
+                <run bold='true'><![CDATA[<[federated.saudiprojectsclean].[none:Calculation_9100000000000000004:ok]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#59636e'>Projects: </run>
+                <run bold='true'><![CDATA[<[federated.saudiprojectsclean].[usr:Calculation_9100000000000000005:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#0550AE' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.saudiprojectsclean].[usr:Calculation_9100000000000000005:qk]</rows>
+        <cols>[federated.saudiprojectsclean].[none:Calculation_9100000000000000004:ok]</cols>
+      </table>
+      <simple-id uuid='{F8A292F1-E1FF-4D1F-AB76-43881D958685}' />
+    </worksheet>
+    <worksheet name='Projects by Status'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#1f2328' fontsize='11'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Saudi Projects (clean)' name='federated.saudiprojectsclean' />
+          </datasources>
+          <datasource-dependencies datasource='federated.saudiprojectsclean'>
+            <column caption='Status Group' datatype='string' name='[Calculation_9100000000000000003]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IIF([status_en]=&apos;Delayed&apos; OR [status_en]=&apos;Stalled&apos; OR [status_en]=&apos;Cancelled&apos;,&apos;At risk&apos;,&apos;All other statuses&apos;)' />
+            </column>
+            <column caption='Projects' datatype='integer' default-format='n#,##0' name='[Calculation_9100000000000000005]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([project_id])' />
+            </column>
+            <column-instance column='[Calculation_9100000000000000003]' derivation='None' name='[none:Calculation_9100000000000000003:nk]' pivot='key' type='nominal' />
+            <column-instance column='[region_en]' derivation='None' name='[none:region_en:nk]' pivot='key' type='nominal' />
+            <column-instance column='[status_en]' derivation='None' name='[none:status_en:nk]' pivot='key' type='nominal' />
+            <column caption='Project ID' datatype='integer' name='[project_id]' role='measure' type='quantitative' />
+            <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[State].[Name]' type='nominal'>
+              <semantic-values semantic-role='[State].[Name]'>
+                <semantic-value key='&quot;الأحساء&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;الجبيل&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;القدية&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;القطيف&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;المنطقة الشرقية&quot;' value='&quot;Eastern Region&quot;' />
+                <semantic-value key='&quot;جدة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+                <semantic-value key='&quot;فيفاء&quot;' value='&quot;Jazan&quot;' />
+                <semantic-value key='&quot;منطقة الباحة&quot;' value='&quot;Al-Baha&quot;' />
+                <semantic-value key='&quot;منطقة الجوف&quot;' value='&quot;Al-Jouf&quot;' />
+                <semantic-value key='&quot;منطقة الحدود الشمالية&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+                <semantic-value key='&quot;منطقة الرياض&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;منطقة القصيم&quot;' value='&quot;Al-Qaseem&quot;' />
+                <semantic-value key='&quot;منطقة المدينة المنورة&quot;' value='&quot;Al Madinah&quot;' />
+                <semantic-value key='&quot;منطقة تبوك&quot;' value='&quot;Tabouk&quot;' />
+                <semantic-value key='&quot;منطقة جازان&quot;' value='&quot;Jazan&quot;' />
+                <semantic-value key='&quot;منطقة حائل&quot;' value='&quot;Hail&quot;' />
+                <semantic-value key='&quot;منطقة عسير&quot;' value='&quot;Aseer&quot;' />
+                <semantic-value key='&quot;منطقة مكة المكرمة&quot;' value='&quot;Makkah Al-Mokarramah&quot;' />
+                <semantic-value key='&quot;منطقة نجران&quot;' value='&quot;Najran&quot;' />
+                <semantic-value key='&quot;وادي الدواسر&quot;' value='&quot;Al-Riyadh&quot;' />
+                <semantic-value key='&quot;وعد الشمال&quot;' value='&quot;Al Hudud ash Shamaliyah&quot;' />
+                <semantic-value key='&quot;ينبع&quot;' value='&quot;Al Madinah&quot;' />
+              </semantic-values>
+            </column>
+            <column caption='Region (EN)' datatype='string' name='[region_en]' role='dimension' type='nominal' />
+            <column caption='Status' datatype='string' name='[status_en]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_9100000000000000005]' derivation='User' name='[usr:Calculation_9100000000000000005:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[Action (Region)]'>
+            <groupfilter function='level-members' level='[region]' user:ui-action-filter='[Action1_REGIONFILTER0000000000000000]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:region_en:nk]' filter-group='3'>
+            <groupfilter function='level-members' level='[none:region_en:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.saudiprojectsclean].[none:status_en:nk]' filter-group='4'>
+            <groupfilter function='level-members' level='[none:status_en:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.saudiprojectsclean].[none:status_en:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.saudiprojectsclean].[usr:Calculation_9100000000000000005:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.saudiprojectsclean].[Action (Region)]</column>
+            <column>[federated.saudiprojectsclean].[none:region_en:nk]</column>
+            <column>[federated.saudiprojectsclean].[none:status_en:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.saudiprojectsclean].[none:status_en:nk]' value='180' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.saudiprojectsclean].[none:Calculation_9100000000000000003:nk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#59636e'>Status: </run>
+                <run bold='true'><![CDATA[<[federated.saudiprojectsclean].[none:status_en:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#59636e'>Projects: </run>
+                <run bold='true'><![CDATA[<[federated.saudiprojectsclean].[usr:Calculation_9100000000000000005:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.saudiprojectsclean].[none:status_en:nk]</rows>
+        <cols>[federated.saudiprojectsclean].[usr:Calculation_9100000000000000005:qk]</cols>
+      </table>
+      <simple-id uuid='{FFDE5860-B513-4361-80EA-1722556A6B19}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Saudi Development Projects'>
+      <style />
+      <size maxheight='768' maxwidth='1366' minheight='768' minwidth='1366' sizing-mode='fixed' />
+      <datasources>
+        <datasource caption='Saudi Projects (clean)' name='federated.saudiprojectsclean' />
+      </datasources>
+      <datasource-dependencies datasource='federated.saudiprojectsclean'>
+        <column-instance column='[region_en]' derivation='None' name='[none:region_en:nk]' pivot='key' type='nominal' />
+        <column-instance column='[status_en]' derivation='None' name='[none:status_en:nk]' pivot='key' type='nominal' />
+        <column caption='Region (EN)' datatype='string' name='[region_en]' role='dimension' type='nominal' />
+        <column caption='Status' datatype='string' name='[status_en]' role='dimension' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='5555' id='11' type-v2='text' w='64056' x='0' y='0'>
+            <formatted-text>
+              <run bold='true' fontcolor='#1f2328' fontsize='18'>Saudi Development Projects</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='2' />
+            </zone-style>
+          </zone>
+          <zone forceUpdate='true' h='4040' id='12' type-v2='text' w='72621' x='0' y='5555'>
+            <formatted-text>
+              <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='8'>An overview of 1,530 development projects across Saudi Arabia&apos;s 13 regions: where they are, their status, and which are at risk.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='2' />
+            </zone-style>
+          </zone>
+          <zone h='9595' id='14' mode='checkdropdown' name='KPI Projects' param='[federated.saudiprojectsclean].[none:status_en:nk]' type-v2='filter' values='database' w='12006' x='87994' y='0' />
+          <zone h='11111' id='15' name='KPI Projects' show-title='false' w='24489' x='0' y='10101'>
+            <zone-style>
+              <format attr='border-color' value='#d1d9e0' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='11111' id='16' name='KPI Under Construction' show-title='false' w='24489' x='25000' y='10101'>
+            <zone-style>
+              <format attr='border-color' value='#d1d9e0' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='11111' id='17' name='KPI At Risk' show-title='false' w='24489' x='50000' y='10101'>
+            <zone-style>
+              <format attr='border-color' value='#d1d9e0' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='11111' id='18' name='KPI Median Budget' show-title='false' w='24489' x='75000' y='10101'>
+            <zone-style>
+              <format attr='border-color' value='#d1d9e0' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='78283' id='19' name='Projects by Region' w='24489' x='0' y='21717'>
+            <zone-style>
+              <format attr='border-color' value='#d1d9e0' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='74242' id='20' name='At-Risk Share by Region' w='22959' x='25000' y='21717'>
+            <zone-style>
+              <format attr='border-color' value='#d1d9e0' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone forceUpdate='true' h='3839' id='21' type-v2='text' w='22959' x='25000' y='96161'>
+            <formatted-text>
+              <run fontcolor='#000000' fontname='Courier New' fontsize='7'>Small regions can show extreme %</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='2' />
+            </zone-style>
+          </zone>
+          <zone h='38889' id='22' name='Projects Map' w='51531' x='48469' y='21717'>
+            <zone-style>
+              <format attr='border-color' value='#d1d9e0' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='38889' id='23' name='Projects by Status' w='25510' x='48469' y='61111'>
+            <zone-style>
+              <format attr='border-color' value='#d1d9e0' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='38889' id='24' name='Projects by Start Year' w='25511' x='74489' y='61111'>
+            <zone-style>
+              <format attr='border-color' value='#d1d9e0' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='10101' id='13' mode='checkdropdown' name='KPI Projects' param='[federated.saudiprojectsclean].[none:region_en:nk]' type-v2='filter' values='database' w='11616' x='76378' y='0' />
+        </zone>
+      </zones>
+      <simple-id uuid='{9B3F12CE-E2F4-4022-A7CF-B90878EEA567}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.5' source-height='44'>
+    <window class='worksheet' name='KPI Projects'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{CBB35A9F-CCD1-430B-AEA3-AE551ECE100C}' />
+    </window>
+    <window class='worksheet' name='KPI Under Construction'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{3C6A99E1-528E-40C0-899F-08A7503C2116}' />
+    </window>
+    <window class='worksheet' name='KPI At Risk'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{5864FB10-7145-4CC0-BCB8-C831721B1BEA}' />
+    </window>
+    <window class='worksheet' name='KPI Median Budget'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{85319518-BC7E-4714-98EC-657DBF14425D}' />
+    </window>
+    <window class='worksheet' name='Projects by Region'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{9E554F02-5A4F-4243-9A11-655E27C9C64A}' />
+    </window>
+    <window class='worksheet' name='Projects by Status'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{9F778EF2-2256-4DEF-A39D-E3A99DE6408A}' />
+    </window>
+    <window class='worksheet' name='Projects by Start Year'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{3270C621-BCFB-4B02-B7DE-8FB7F0F2A4FF}' />
+    </window>
+    <window class='worksheet' name='At-Risk Share by Region'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{401EF551-01C7-44AE-9FF3-F0516710BE05}' />
+    </window>
+    <window class='worksheet' name='Projects Map'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{4FE2C5AA-323D-42ED-84B7-AA9DDB25E4C7}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Saudi Development Projects'>
+      <viewpoints>
+        <viewpoint name='At-Risk Share by Region'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI At Risk'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI Median Budget'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI Projects'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI Under Construction'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Projects Map'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Projects by Region'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Projects by Start Year'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Projects by Status'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{96816DCA-33E8-4C9D-B7E0-4A9F5DA7FC5E}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Projects by Start Year' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Projects by Status' width='192'>
+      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
+      gg==
+    </thumbnail>
+    <thumbnail height='192' name='Saudi Development Projects' width='192'>
+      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
+      OZwT5tG4OI8AAAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
