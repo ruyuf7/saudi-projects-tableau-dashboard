@@ -12,7 +12,7 @@ The source data has one row per **project and sector**, so a mixed-use project a
 
 1. **Data quality audit** in Python ([notebook](notebooks/01_data_quality_audit.ipynb)): duplicates, region names, missing values and sector coverage.
 2. **Cleaning:**
-   - Merged 657 repeated rows into one row per project; the sectors are kept in a separate table.
+   - Merged 652 repeated rows into one row per project (2,182 rows → 1,530 projects); the sectors are kept in a separate table.
    - Mapped 26 region values (spelling variants and city names) to the 13 administrative regions.
    - Added English labels for region, status and sector.
 3. **Tableau dashboard:**
