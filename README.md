@@ -43,6 +43,8 @@ Counting rows made Riyadh look clearly ahead. After cleaning, Riyadh and Makkah 
 
 ## Data limitations
 
+- **Time coverage:** projects that started between 1971 and 2020, with 97% of known start years between 2005 and 2020. Statuses (such as "under construction") reflect the time the data was collected, not today.
+- One project (Beach Towers, King Abdullah Economic City) appears twice with conflicting statuses (stalled and completed). Both records are kept, so the true count may be 1,529.
 - The budget is missing for 62% of projects, and the start year for 45%.
 - The source reports 902 commercial projects, but only 500 are in the file.
 
