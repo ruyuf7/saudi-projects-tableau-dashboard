@@ -22,6 +22,20 @@ The source data has one row per **project and sector**, so a mixed-use project a
    - Projects by status and by start year.
    - Region and Status filters; clicking a region on the map filters the other charts.
 
+## Tableau calculations
+
+| Field | Formula | Purpose |
+|---|---|---|
+| Projects | `COUNT([project_id])` | Number of unique projects |
+| Under Construction % | `SUM(IIF([status_en]='Under construction',1,0)) / COUNT([project_id])` | Share of projects under construction |
+| At Risk % | `SUM(IIF([status_en]='Delayed' OR [status_en]='Stalled' OR [status_en]='Cancelled',1,0)) / COUNT([project_id])` | Share of delayed, stalled or cancelled projects |
+| Status Group | `IIF([status_en]='Delayed' OR [status_en]='Stalled' OR [status_en]='Cancelled','At risk','All other statuses')` | Colors at-risk statuses in the status chart |
+| Start Year | `IF [year_start] >= 2005 THEN INT([year_start]) END` | Start year for the trend chart (from 2005) |
+| Share of Projects | `COUNT([project_id]) / TOTAL(COUNT([project_id]))` | Table calculation: each region's share of all projects, shown in the map tooltip |
+| Median budget | `MEDIAN([project_budget_million])` | Typical project budget, less affected by mega-projects than the mean |
+
+Interactivity: a filter action from the map to the other charts, shared Region and Status filters, and custom tooltips.
+
 ## What changed after cleaning
 
 | | Before (raw rows) | After (unique projects) |
